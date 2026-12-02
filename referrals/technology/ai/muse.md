@@ -61,6 +61,9 @@ alternative_codes:
   - code: Y28OQF
     submitted_by: leopark-muse
     note: Community contributor code (1 billion free tokens for both sides, 22 uses left)
+    - code: JJRJFT
+          submitted_by: maojingwenwen-star
+      note: Community contributor code (1 billion free tokens for both sides, 30 uses remaining)
 status: active
 category:
   - technology
