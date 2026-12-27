@@ -47,13 +47,13 @@ const referrals = referralFiles.map(file => {
   const totalVotes = (data.verification?.working_votes || 0) + (data.verification?.not_working_votes || 0);
   const confidence = totalVotes > 0
     ? Math.round((data.verification.working_votes / totalVotes) * 100)
-    : 80;
+    : 0;
 
   return {
     ...data,
     verification: {
       ...data.verification,
-      confidence: data.verification?.confidence || confidence
+      confidence: data.verification?.confidence ?? confidence
     },
     markdown_content: parsed.content.trim(),
     source_file: file,

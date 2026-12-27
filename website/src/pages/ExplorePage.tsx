@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import { Search, RotateCcw, ShieldCheck } from 'lucide-react';
 import { useData } from '../context/DataContext';
 import { ReferralCard } from '../components/common/ReferralCard';
+import { isVerified } from '../utils/verification';
 
 export const ExplorePage: React.FC = () => {
   const { referrals, categories } = useData();
@@ -40,7 +41,7 @@ export const ExplorePage: React.FC = () => {
 
       if (selectedCategory && !r.category.includes(selectedCategory)) return false;
       if (selectedTag && !r.tags.includes(selectedTag)) return false;
-      if (verifiedOnly && (r.verification?.confidence || 0) < 85) return false;
+      if (verifiedOnly && (!isVerified(r) || (r.verification?.confidence ?? 0) < 85)) return false;
 
       return true;
     }).sort((a, b) => {
@@ -76,7 +77,7 @@ export const ExplorePage: React.FC = () => {
           Explore Referral Programs
         </h1>
         <p className="text-xs sm:text-sm text-stone-500 mt-1">
-          Browse verified referral rewards, gift cards, and coupons in India.
+          Browse referral rewards, gift cards, and coupons in India.
         </p>
       </div>
 

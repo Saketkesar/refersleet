@@ -17,7 +17,7 @@ const scoredContributors = contributors.map((c: any) => {
     r.alternative_codes?.some((alt: any) => alt.submitted_by?.toLowerCase() === c.username.toLowerCase())
   );
   const approvedCount = ownSubmissions.length || c.approved_submissions || 1;
-  const verifiedCount = c.verified_submissions || 50;
+  const verifiedCount = c.verified_submissions ?? 0;
   const validReports = c.valid_reports || 0;
 
   const calculatedReputation = (approvedCount * 10) + (verifiedCount * 2) + (validReports * 5);
