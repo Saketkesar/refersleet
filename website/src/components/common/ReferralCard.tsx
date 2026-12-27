@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, ShieldCheck } from 'lucide-react';
 import { Referral } from '../../types';
+import { isVerified, verificationLabel } from '../../utils/verification';
 
 interface ReferralCardProps {
   referral: Referral;
@@ -50,10 +51,12 @@ export const ReferralCard: React.FC<ReferralCardProps> = ({ referral }) => {
             </div>
           </div>
 
-          <div className="flex items-center gap-1 text-[11px] font-medium text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
-            <ShieldCheck className="w-3 h-3 text-emerald-600" />
-            <span>{referral.verification?.confidence || 100}%</span>
-          </div>
+          {isVerified(referral) && (
+            <div className="flex items-center gap-1 text-[11px] font-medium text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
+              <ShieldCheck className="w-3 h-3 text-emerald-600" />
+              <span>{referral.verification.confidence ?? 0}%</span>
+            </div>
+          )}
         </div>
 
         {/* Notion Callout Box for Reward */}
@@ -84,7 +87,7 @@ export const ReferralCard: React.FC<ReferralCardProps> = ({ referral }) => {
       {/* Footer: Details & Action */}
       <div className="pt-3 border-t border-stone-100 flex items-center justify-between gap-3 text-xs">
         <div className="text-stone-400 font-mono text-[11px]">
-          verified program
+          {verificationLabel(referral)}
         </div>
 
         <div className="flex items-center gap-2">

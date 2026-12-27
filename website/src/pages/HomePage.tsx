@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { useData } from '../context/DataContext';
 import { ReferralCard } from '../components/common/ReferralCard';
+import { isVerified, verificationLabel } from '../utils/verification';
 
 export const HomePage: React.FC = () => {
   const { referrals } = useData();
@@ -98,10 +99,10 @@ export const HomePage: React.FC = () => {
           
           <div>
             <h2 className="text-xl font-bold text-stone-900">
-              Verified Referrals
+              Referral Programs
             </h2>
             <p className="text-xs text-stone-500">
-              Browse genuine programs with direct links, reward models, and verified payouts.
+              Compare program terms, reward models and verification status.
             </p>
           </div>
 
@@ -218,7 +219,7 @@ export const HomePage: React.FC = () => {
                     <th>User Reward</th>
                     <th>Reward Type</th>
                     <th>Category</th>
-                    <th>Verified</th>
+                    <th>Verification</th>
                     <th className="text-right">Action</th>
                   </tr>
                 </thead>
@@ -262,9 +263,11 @@ export const HomePage: React.FC = () => {
                         {referral.category[0]}
                       </td>
                       <td className="whitespace-nowrap">
-                        <span className="font-mono text-emerald-800 bg-emerald-50 px-1.5 py-0.5 rounded text-[11px] border border-emerald-200 font-semibold">
-                          {referral.verification.confidence}%
-                        </span>
+                        {isVerified(referral) ? (
+                          <span className="font-mono text-emerald-800 bg-emerald-50 px-1.5 py-0.5 rounded text-[11px] border border-emerald-200 font-semibold">
+                            {referral.verification.confidence}%
+                          </span>
+                        ) : verificationLabel(referral)}
                       </td>
                       <td className="text-right whitespace-nowrap">
                         <Link
