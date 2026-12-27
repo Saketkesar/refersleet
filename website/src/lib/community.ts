@@ -6,7 +6,7 @@ export interface SharedVoteSummary {
   last_worked_at: string | null;
 }
 
-const API_BASE = (import.meta.env.VITE_COMMUNITY_API_URL || '').replace(/\/+$/, '');
+const API_BASE = (import.meta.env.VITE_COMMUNITY_API_URL || 'https://refersleet-votes.rewardsleet.workers.dev').replace(/\/+$/, '');
 
 export function hasCommunityApi(): boolean {
   return Boolean(API_BASE);
