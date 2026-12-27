@@ -7,6 +7,26 @@
     <!-- Google Search Console Verification -->
     <meta name="google-site-verification" content="O2QApBP1sjq89e77Rl7R2jOxpO8RsvXBP-uxxrciEgU" />
 
+    <!-- Redirect legacy #/ links and GitHub Pages 404 SPA fallbacks -->
+    <script>
+      (function () {
+        var base = '/refersleet';
+        var hash = window.location.hash;
+        if (hash && hash.indexOf('#/') === 0) {
+          var cleanTarget = base + hash.slice(1);
+          window.location.replace(cleanTarget);
+          return;
+        }
+        var params = new URLSearchParams(window.location.search);
+        var p = params.get('p');
+        if (p) {
+          var q = params.get('q');
+          var restored = base + (p.charAt(0) === '/' ? p : '/' + p) + (q ? '?' + q : '');
+          window.history.replaceState(null, '', restored);
+        }
+      })();
+    </script>
+
     <!-- Primary SEO Meta Tags -->
     <title>Refersleet — Verified Referral Directory, AI Credits, Kuro, Chatwait & Cash Rewards (2026)</title>
     <meta name="title" content="Refersleet — Verified Referral Directory, AI Credits, Kuro, Chatwait & Cash Rewards (2026)" />
@@ -59,7 +79,7 @@
           "inLanguage": "en-US",
           "potentialAction": {
             "@type": "SearchAction",
-            "target": "https://saketkesar.github.io/refersleet/#/explore?search={search_term_string}",
+            "target": "https://saketkesar.github.io/refersleet/explore?q={search_term_string}",
             "query-input": "required name=search_term_string"
           },
           "publisher": {
@@ -77,70 +97,70 @@
               "@type": "ListItem",
               "position": 1,
               "name": "Chatwait AI Extension",
-              "url": "https://saketkesar.github.io/refersleet/#/referrals/chatwait",
+              "url": "https://saketkesar.github.io/refersleet/referrals/chatwait",
               "description": "Get paid 50% ad revenue while AI thinks on ChatGPT, Claude, and Gemini with zero chat tracking."
             },
             {
               "@type": "ListItem",
               "position": 2,
               "name": "Kuro Screen Recording Earnings",
-              "url": "https://saketkesar.github.io/refersleet/#/referrals/kuro",
+              "url": "https://saketkesar.github.io/refersleet/referrals/kuro",
               "description": "Get paid ₹100/hour for screen recordings during study or computer work for AI research."
             },
             {
               "@type": "ListItem",
               "position": 3,
               "name": "Muse Free AI Tokens",
-              "url": "https://saketkesar.github.io/refersleet/#/referrals/muse",
+              "url": "https://saketkesar.github.io/refersleet/referrals/muse",
               "description": "1 billion free Muse tokens for both sides with community-verified invite codes."
             },
             {
               "@type": "ListItem",
-              "position": 3,
+              "position": 4,
               "name": "Agent Router AI Credits",
-              "url": "https://saketkesar.github.io/refersleet/#/referrals/agent-router",
+              "url": "https://saketkesar.github.io/refersleet/referrals/agent-router",
               "description": "Dual-sided $150 referrer and $50 user AI compute credits for LLM routing across Claude 3.5 Sonnet, GPT-4o, and DeepSeek."
             },
             {
               "@type": "ListItem",
-              "position": 4,
+              "position": 5,
               "name": "Zulti Cash Games & Free Play",
-              "url": "https://saketkesar.github.io/refersleet/#/referrals/zulti",
+              "url": "https://saketkesar.github.io/refersleet/referrals/zulti",
               "description": "30 XP, 200 free gems, and free play worth up to $10 on free wheel spins and USD prize draws."
             },
             {
               "@type": "ListItem",
-              "position": 5,
+              "position": 6,
               "name": "FamApp by FamPay UPI Bonus",
-              "url": "https://saketkesar.github.io/refersleet/#/referrals/famapp",
+              "url": "https://saketkesar.github.io/refersleet/referrals/famapp",
               "description": "₹20 instant FamCash on first UPI payment using famX wallet."
             },
             {
               "@type": "ListItem",
-              "position": 6,
+              "position": 7,
               "name": "Honey by PayPal Coupons",
-              "url": "https://saketkesar.github.io/refersleet/#/referrals/honey",
+              "url": "https://saketkesar.github.io/refersleet/referrals/honey",
               "description": "500 Honey Gold on first qualifying purchase redeemable for gift cards."
             },
             {
               "@type": "ListItem",
-              "position": 7,
+              "position": 8,
               "name": "Pawns.app Passive Income Bonus",
-              "url": "https://saketkesar.github.io/refersleet/#/referrals/pawns-app",
+              "url": "https://saketkesar.github.io/refersleet/referrals/pawns-app",
               "description": "$3 starter bonus across first 3 cashouts via internet sharing and surveys."
             },
             {
               "@type": "ListItem",
-              "position": 8,
+              "position": 9,
               "name": "PollPe Instant Opinion Survey Cash",
-              "url": "https://saketkesar.github.io/refersleet/#/referrals/pollpe",
+              "url": "https://saketkesar.github.io/refersleet/referrals/pollpe",
               "description": "₹10 instant signup bonus with UPI and Amazon gift card cashouts."
             },
             {
               "@type": "ListItem",
-              "position": 9,
+              "position": 10,
               "name": "Rooter Gaming Rewards",
-              "url": "https://saketkesar.github.io/refersleet/#/referrals/rooter",
+              "url": "https://saketkesar.github.io/refersleet/referrals/rooter",
               "description": "₹100 bonus coins redeemable for gaming credits, Google Play balance, and Free Fire diamonds."
             }
           ]

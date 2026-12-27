@@ -1,5 +1,5 @@
-import React from 'react';
-import { HashRouter as Router, Routes, Route } from 'react-router-dom';
+import React, { useEffect } from 'react';
+import { BrowserRouter as Router, Routes, Route, useNavigate } from 'react-router-dom';
 import { DataProvider } from './context/DataContext';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
@@ -19,10 +19,25 @@ import { GuidesPage } from './pages/GuidesPage';
 import { ComparePage } from './pages/ComparePage';
 import { PayoutPage } from './pages/PayoutPage';
 
+const HashRedirect: React.FC = () => {
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    const hash = window.location.hash;
+    if (hash && hash.startsWith('#/')) {
+      const target = hash.slice(1);
+      navigate(target, { replace: true });
+    }
+  }, [navigate]);
+
+  return null;
+};
+
 export const App: React.FC = () => {
   return (
     <DataProvider>
-      <Router>
+      <Router basename="/refersleet">
+        <HashRedirect />
         <div className="flex flex-col min-h-screen bg-[#FFFFFF] text-[#191716] dark:bg-stone-950 dark:text-stone-100 font-sans selection:bg-orange-100 selection:text-orange-900 transition-colors">
           <Navbar />
           <main className="flex-1">

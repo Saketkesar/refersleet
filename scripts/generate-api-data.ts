@@ -63,8 +63,8 @@ fs.writeFileSync(path.join(publicApiDir, 'stats.json'), JSON.stringify(stats, nu
 // Generate RSS 2.0 Feed
 const rssItems = referrals.map((r: any) => `    <item>
       <title><![CDATA[${r.name}: ${r.reward.referred_user}]]></title>
-      <link>https://saketkesar.github.io/refersleet/#/referrals/${r.slug}</link>
-      <guid>https://saketkesar.github.io/refersleet/#/referrals/${r.slug}</guid>
+      <link>https://saketkesar.github.io/refersleet/referrals/${r.slug}</link>
+      <guid>https://saketkesar.github.io/refersleet/referrals/${r.slug}</guid>
       <pubDate>${new Date(r.submitted_at).toUTCString()}</pubDate>
       <description><![CDATA[${r.reward.description}]]></description>
       <category>${r.category[0] || 'General'}</category>

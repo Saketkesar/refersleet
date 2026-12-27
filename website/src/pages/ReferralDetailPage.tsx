@@ -48,7 +48,7 @@ export const ReferralDetailPage: React.FC = () => {
       ? `${referral.name} Referral Code (${displayedCode}) – Get ${referral.reward.referred_user} | Refersleet`
       : `${referral.name} Referral Program | Refersleet`;
     const metaDescription = `${verificationLabel(referral)}. ${referral.reward.description}`;
-    const pageUrl = `https://saketkesar.github.io/refersleet/#/referrals/${referral.slug}`;
+    const pageUrl = `https://saketkesar.github.io/refersleet/referrals/${referral.slug}`;
     const pageImage = referral.screenshots?.[0] || 'https://saketkesar.github.io/refersleet/logo.png';
 
     document.title = pageTitle;
@@ -78,13 +78,9 @@ export const ReferralDetailPage: React.FC = () => {
       canonicalEl.setAttribute('href', pageUrl);
     }
 
-    // Inject JSON-LD Rich Snippet for 100% SEO Score with AggregateRating
+    // Inject clean JSON-LD BreadcrumbList (no AggregateRating from synthetic votes)
     const schemaScriptId = 'referral-jsonld';
     let scriptEl = document.getElementById(schemaScriptId) as HTMLScriptElement | null;
-    if (!isVerified(referral) || !referral.verification.working_votes) {
-      scriptEl?.remove();
-      return;
-    }
     if (!scriptEl) {
       scriptEl = document.createElement('script');
       scriptEl.id = schemaScriptId;
@@ -92,56 +88,27 @@ export const ReferralDetailPage: React.FC = () => {
       document.head.appendChild(scriptEl);
     }
 
-    const workingVotes = referral.verification.working_votes;
-    const ratingValue = (referral.verification.confidence / 20).toFixed(1);
-
     scriptEl.textContent = JSON.stringify({
       '@context': 'https://schema.org',
-      '@graph': [
+      '@type': 'BreadcrumbList',
+      'itemListElement': [
         {
-          '@type': 'Product',
-          'name': referral.name,
-          'image': pageImage,
-          'description': referral.description,
-          'aggregateRating': {
-            '@type': 'AggregateRating',
-            'ratingValue': ratingValue,
-            'bestRating': '5',
-            'worstRating': '1',
-            'ratingCount': workingVotes
-          },
-          'offers': {
-            '@type': 'Offer',
-            'price': '0',
-            'priceCurrency': 'USD',
-            'availability': 'https://schema.org/InStock',
-            'priceValidUntil': '2027-12-31',
-            'url': referral.redirect?.destination_url || referral.official_website,
-            'description': referral.reward.referred_user
-          }
+          '@type': 'ListItem',
+          'position': 1,
+          'name': 'Home',
+          'item': 'https://saketkesar.github.io/refersleet/'
         },
         {
-          '@type': 'BreadcrumbList',
-          'itemListElement': [
-            {
-              '@type': 'ListItem',
-              'position': 1,
-              'name': 'Home',
-              'item': 'https://saketkesar.github.io/refersleet/'
-            },
-            {
-              '@type': 'ListItem',
-              'position': 2,
-              'name': referral.category[0] || 'Directory',
-              'item': `https://saketkesar.github.io/refersleet/#/explore`
-            },
-            {
-              '@type': 'ListItem',
-              'position': 3,
-              'name': referral.name,
-              'item': pageUrl
-            }
-          ]
+          '@type': 'ListItem',
+          'position': 2,
+          'name': referral.category[0] || 'Directory',
+          'item': 'https://saketkesar.github.io/refersleet/explore'
+        },
+        {
+          '@type': 'ListItem',
+          'position': 3,
+          'name': referral.name,
+          'item': pageUrl
         }
       ]
     });
@@ -287,7 +254,7 @@ export const ReferralDetailPage: React.FC = () => {
             <span className="text-[11px] text-stone-400 font-mono hidden sm:inline">Share:</span>
             
             <a
-              href={`https://api.whatsapp.com/send?text=${encodeURIComponent(`${shareText} https://saketkesar.github.io/refersleet/#/referrals/${referral.slug}`)}`}
+              href={`https://api.whatsapp.com/send?text=${encodeURIComponent(`${shareText} https://saketkesar.github.io/refersleet/referrals/${referral.slug}`)}`}
               target="_blank"
               rel="noopener noreferrer"
               className="px-2.5 py-1.5 bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 rounded-md text-[11px] font-medium transition-colors inline-flex items-center gap-1"
@@ -297,7 +264,7 @@ export const ReferralDetailPage: React.FC = () => {
             </a>
 
             <a
-              href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(`https://saketkesar.github.io/refersleet/#/referrals/${referral.slug}`)}&via=Saketkesar`}
+              href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(`https://saketkesar.github.io/refersleet/referrals/${referral.slug}`)}&via=Saketkesar`}
               target="_blank"
               rel="noopener noreferrer"
               className="px-2.5 py-1.5 bg-stone-100 hover:bg-stone-200 text-stone-800 border border-stone-200 rounded-md text-[11px] font-medium transition-colors inline-flex items-center gap-1"
@@ -307,7 +274,7 @@ export const ReferralDetailPage: React.FC = () => {
             </a>
 
             <a
-              href={`https://t.me/share/url?url=${encodeURIComponent(`https://saketkesar.github.io/refersleet/#/referrals/${referral.slug}`)}&text=${encodeURIComponent(shareText)}`}
+              href={`https://t.me/share/url?url=${encodeURIComponent(`https://saketkesar.github.io/refersleet/referrals/${referral.slug}`)}&text=${encodeURIComponent(shareText)}`}
               target="_blank"
               rel="noopener noreferrer"
               className="px-2.5 py-1.5 bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200 rounded-md text-[11px] font-medium transition-colors inline-flex items-center gap-1"
