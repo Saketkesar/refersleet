@@ -1,18 +1,31 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { 
   Search, 
   Plus, 
   Menu, 
   X,
-  Github
+  Github,
+  Moon,
+  Sun
 } from 'lucide-react';
 
 export const Navbar: React.FC = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
+  const [isDark, setIsDark] = useState<boolean>(() => {
+    if (typeof window === 'undefined') return false;
+    const saved = localStorage.getItem('refersleet-theme');
+    if (saved) return saved === 'dark';
+    return window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false;
+  });
   const navigate = useNavigate();
   const location = useLocation();
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', isDark);
+    localStorage.setItem('refersleet-theme', isDark ? 'dark' : 'light');
+  }, [isDark]);
 
   const handleSearchSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -26,7 +39,7 @@ export const Navbar: React.FC = () => {
   const isActive = (path: string) => location.pathname === path;
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-stone-200">
+    <header className="sticky top-0 z-50 w-full bg-white/95 dark:bg-stone-950/95 backdrop-blur-md border-b border-stone-200 dark:border-stone-800">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
         <div className="flex items-center justify-between h-14 gap-4">
           
@@ -61,9 +74,27 @@ export const Navbar: React.FC = () => {
               </Link>
 
               <Link
+                to="/guides"
+                className={`px-3 py-1.5 rounded-md text-stone-600 hover:text-stone-900 hover:bg-stone-100 dark:text-stone-300 dark:hover:text-white dark:hover:bg-stone-800 transition-colors ${
+                  location.pathname.startsWith('/guides') ? 'text-stone-900 dark:text-white font-semibold bg-stone-100 dark:bg-stone-800' : ''
+                }`}
+              >
+                Guides
+              </Link>
+
+              <Link
+                to="/compare/kuro-vs-chatwait"
+                className={`px-3 py-1.5 rounded-md text-stone-600 hover:text-stone-900 hover:bg-stone-100 dark:text-stone-300 dark:hover:text-white dark:hover:bg-stone-800 transition-colors ${
+                  location.pathname.startsWith('/compare') ? 'text-stone-900 dark:text-white font-semibold bg-stone-100 dark:bg-stone-800' : ''
+                }`}
+              >
+                Compare
+              </Link>
+
+              <Link
                 to="/api-docs"
-                className={`px-3 py-1.5 rounded-md text-stone-600 hover:text-stone-900 hover:bg-stone-100 transition-colors ${
-                  isActive('/api-docs') ? 'text-stone-900 font-semibold bg-stone-100' : ''
+                className={`px-3 py-1.5 rounded-md text-stone-600 hover:text-stone-900 hover:bg-stone-100 dark:text-stone-300 dark:hover:text-white dark:hover:bg-stone-800 transition-colors ${
+                  isActive('/api-docs') ? 'text-stone-900 dark:text-white font-semibold bg-stone-100 dark:bg-stone-800' : ''
                 }`}
               >
                 API Feeds
@@ -100,6 +131,17 @@ export const Navbar: React.FC = () => {
               <Plus className="w-3.5 h-3.5" />
               <span>Add Referral</span>
             </Link>
+
+            {/* Dark mode toggle */}
+            <button
+              type="button"
+              onClick={() => setIsDark((prev) => !prev)}
+              className="p-1.5 text-stone-500 hover:text-stone-800 hover:bg-stone-100 dark:text-stone-400 dark:hover:text-stone-100 dark:hover:bg-stone-800 rounded-md transition-colors cursor-pointer"
+              title={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+              aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+            >
+              {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+            </button>
 
             {/* GitHub link */}
             <a
@@ -161,9 +203,30 @@ export const Navbar: React.FC = () => {
               API Feeds
             </Link>
             <Link
+              to="/guides"
+              onClick={() => setMobileMenuOpen(false)}
+              className="p-2 rounded hover:bg-stone-100 text-stone-700 dark:text-stone-200 dark:hover:bg-stone-800"
+            >
+              Guides
+            </Link>
+            <Link
+              to="/compare/kuro-vs-chatwait"
+              onClick={() => setMobileMenuOpen(false)}
+              className="p-2 rounded hover:bg-stone-100 text-stone-700 dark:text-stone-200 dark:hover:bg-stone-800"
+            >
+              Compare
+            </Link>
+            <Link
+              to="/payout/upi"
+              onClick={() => setMobileMenuOpen(false)}
+              className="p-2 rounded hover:bg-stone-100 text-stone-700 dark:text-stone-200 dark:hover:bg-stone-800"
+            >
+              By Payout
+            </Link>
+            <Link
               to="/about"
               onClick={() => setMobileMenuOpen(false)}
-              className="p-2 rounded hover:bg-stone-100 text-stone-700"
+              className="p-2 rounded hover:bg-stone-100 text-stone-700 dark:text-stone-200 dark:hover:bg-stone-800"
             >
               About
             </Link>

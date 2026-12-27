@@ -18,6 +18,9 @@ country:
   - AU
   - DE
   - FR
+payout_methods:
+  - cash
+  - paypal
 official_website: https://chatwait.com
 reward:
   referrer: "50% ad revenue share & referral cash bonuses"

@@ -46,6 +46,16 @@ export interface AlternativeCode {
   note?: string;
 }
 
+export type PayoutMethod =
+  | 'upi'
+  | 'gift_card'
+  | 'paypal'
+  | 'ai_credits'
+  | 'crypto'
+  | 'cash'
+  | 'discount'
+  | 'other';
+
 export interface Referral {
   id: string;
   name: string;
@@ -56,6 +66,7 @@ export interface Referral {
   category: string[];
   subcategories?: string[];
   country: string[];
+  payout_methods?: PayoutMethod[];
   official_website: string;
   reward: Reward;
   eligibility: string[];

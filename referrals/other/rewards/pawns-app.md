@@ -13,6 +13,10 @@ country:
   - IN
   - EU
   - GB
+payout_methods:
+  - paypal
+  - gift_card
+  - crypto
 official_website: https://pawns.app
 reward:
   referrer: "$3 bonus ($1 x 3 payouts) + 10% commission"

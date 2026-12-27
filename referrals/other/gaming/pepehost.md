@@ -10,6 +10,8 @@ subcategories:
 country:
   - PL
   - DE
+payout_methods:
+  - discount
 official_website: https://pepehost.eu/en/
 reward:
   referrer: "None, this is a public promo code"

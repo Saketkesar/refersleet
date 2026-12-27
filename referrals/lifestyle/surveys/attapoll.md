@@ -13,6 +13,9 @@ country:
   - US
   - EU
   - GB
+payout_methods:
+  - paypal
+  - gift_card
 official_website: https://attapoll.com
 reward:
   referrer: "10% of referral earnings + Signup bonus"

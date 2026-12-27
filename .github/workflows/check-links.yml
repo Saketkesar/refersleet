@@ -1,0 +1,48 @@
+name: Weekly Dead-Link Checker
+
+on:
+  schedule:
+    # Every Monday at 04:00 UTC
+    - cron: '0 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Check all referral links
+        run: npx tsx scripts/check-live-links.ts
+
+      - name: Open or update GitHub Issue for failing links
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -f /tmp/dead-links-report.md ]; then
+            echo "No dead links detected."
+            exit 0
+          fi
+
+          EXISTING=$(gh issue list --label "dead-links" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body-file /tmp/dead-links-report.md
+          else
+            gh label create "dead-links" --color "D93F0B" --description "Automated dead-link report" --force || true
+            gh issue create \
+              --title "Dead link check: failing referral URLs detected" \
+              --label "dead-links" \
+              --body-file /tmp/dead-links-report.md
+          fi

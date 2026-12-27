@@ -12,6 +12,8 @@ country:
   - US
   - IN
   - EU
+payout_methods:
+  - ai_credits
 official_website: https://agentrouter.org
 reward:
   referrer: "$150.00 AI Credits"

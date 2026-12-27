@@ -15,12 +15,15 @@ import { ContributorDetailPage } from './pages/ContributorDetailPage';
 import { LeaderboardPage } from './pages/LeaderboardPage';
 import { AboutPage, DisclosurePage, FAQPage } from './pages/InfoPages';
 import { ApiDocsPage } from './pages/ApiDocsPage';
+import { GuidesPage } from './pages/GuidesPage';
+import { ComparePage } from './pages/ComparePage';
+import { PayoutPage } from './pages/PayoutPage';
 
 export const App: React.FC = () => {
   return (
     <DataProvider>
       <Router>
-        <div className="flex flex-col min-h-screen bg-[#FFFFFF] text-[#191716] font-sans selection:bg-orange-100 selection:text-orange-900">
+        <div className="flex flex-col min-h-screen bg-[#FFFFFF] text-[#191716] dark:bg-stone-950 dark:text-stone-100 font-sans selection:bg-orange-100 selection:text-orange-900 transition-colors">
           <Navbar />
           <main className="flex-1">
             <Routes>
@@ -28,6 +31,11 @@ export const App: React.FC = () => {
               <Route path="/explore" element={<ExplorePage />} />
               <Route path="/referrals/:slug" element={<ReferralDetailPage />} />
               <Route path="/category/:slug" element={<CategoryDetailPage />} />
+              <Route path="/payout/:type" element={<PayoutPage />} />
+              <Route path="/guides" element={<GuidesPage />} />
+              <Route path="/guides/:slug" element={<GuidesPage />} />
+              <Route path="/compare" element={<ComparePage />} />
+              <Route path="/compare/:pair" element={<ComparePage />} />
               <Route path="/r/:slug" element={<RedirectSimulatorPage />} />
               <Route path="/submit" element={<SubmitPage />} />
               <Route path="/leaderboard" element={<LeaderboardPage />} />

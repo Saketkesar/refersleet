@@ -15,6 +15,10 @@ country:
   - GB
   - IN
   - AU
+payout_methods:
+  - cash
+  - paypal
+  - gift_card
 official_website: https://zulti.com
 reward:
   referrer: "$1.00 per referral + Free Play (up to $10), 500 gems, 50 XP & 20% draw prize match"

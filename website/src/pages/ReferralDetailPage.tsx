@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { 
   ArrowLeft, 
@@ -7,11 +7,16 @@ import {
   FileText,
   Share2,
   Check,
-  Copy
+  Copy,
+  Shuffle
 } from 'lucide-react';
 import { useData } from '../context/DataContext';
 import { VerificationVoting } from '../components/common/VerificationVoting';
+import { EarningsCalculator } from '../components/common/EarningsCalculator';
 import { isVerified, verificationLabel } from '../utils/verification';
+import { getCodePool, pickRandomCode } from '../lib/codes';
+import { PAYOUT_META } from '../lib/payouts';
+import type { AlternativeCode } from '../types';
 
 export const ReferralDetailPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -22,12 +27,24 @@ export const ReferralDetailPage: React.FC = () => {
 
   const referral = referrals.find(r => r.slug === slug || r.id === slug);
 
+  const codePool = useMemo(() => (referral ? getCodePool(referral) : []), [referral]);
+  const hasRotatingPool = codePool.length > 1;
+  const [activeCodeEntry, setActiveCodeEntry] = useState<AlternativeCode | null>(null);
+
+  useEffect(() => {
+    setActiveCodeEntry(pickRandomCode(codePool));
+    setCopiedCode(false);
+    setCopiedCodeValue(null);
+  }, [referral?.id, codePool.length]);
+
+  const displayedCode = activeCodeEntry?.code || referral?.code || null;
+
   React.useEffect(() => {
     if (!referral) return;
     
     // Dynamic SEO 100 Title & Meta Tags
-    const pageTitle = referral.code
-      ? `${referral.name} Referral Code (${referral.code}) – Get ${referral.reward.referred_user} | Refersleet`
+    const pageTitle = displayedCode
+      ? `${referral.name} Referral Code (${displayedCode}) – Get ${referral.reward.referred_user} | Refersleet`
       : `${referral.name} Referral Program | Refersleet`;
     const metaDescription = `${verificationLabel(referral)}. ${referral.reward.description}`;
     const pageUrl = `https://saketkesar.github.io/refersleet/#/referrals/${referral.slug}`;
@@ -232,10 +249,10 @@ export const ReferralDetailPage: React.FC = () => {
               <ArrowUpRight className="w-3.5 h-3.5" />
             </Link>
 
-            {referral.code && (
-              <div className="inline-flex items-center gap-2 bg-orange-50 border border-orange-200 rounded-lg px-3 py-1.5 shadow-2xs">
-                <span className="text-[11px] text-stone-500 font-medium font-mono">CODE:</span>
-                <span className="font-mono text-xs font-bold text-orange-950 bg-white px-2 py-0.5 rounded border border-orange-200 select-all">
+            {!hasRotatingPool && referral.code && (
+              <div className="inline-flex items-center gap-2 bg-orange-50 border border-orange-200 rounded-lg px-3 py-1.5 shadow-2xs dark:bg-orange-950/30 dark:border-orange-900">
+                <span className="text-[11px] text-stone-500 font-medium font-mono dark:text-stone-400">CODE:</span>
+                <span className="font-mono text-xs font-bold text-orange-950 bg-white px-2 py-0.5 rounded border border-orange-200 select-all dark:bg-stone-900 dark:text-orange-200 dark:border-orange-800">
                   {referral.code}
                 </span>
                 <button
@@ -245,7 +262,7 @@ export const ReferralDetailPage: React.FC = () => {
                     setCopiedCode(true);
                     setTimeout(() => setCopiedCode(false), 2000);
                   }}
-                  className="px-2 py-0.5 bg-white hover:bg-stone-50 border border-stone-200 rounded text-[11px] font-semibold text-stone-700 hover:text-stone-900 inline-flex items-center gap-1 cursor-pointer transition-colors"
+                  className="px-2 py-0.5 bg-white hover:bg-stone-50 border border-stone-200 rounded text-[11px] font-semibold text-stone-700 hover:text-stone-900 inline-flex items-center gap-1 cursor-pointer transition-colors dark:bg-stone-800 dark:border-stone-700 dark:text-stone-200"
                 >
                   {copiedCode ? <Check className="w-3 h-3 text-emerald-600" /> : <Copy className="w-3 h-3 text-stone-500" />}
                   <span>{copiedCode ? 'Copied' : 'Copy'}</span>
@@ -301,62 +318,88 @@ export const ReferralDetailPage: React.FC = () => {
         </div>
       </div>
 
-      {/* Community Codes Picker (Users Choice) */}
-      {referral.alternative_codes && referral.alternative_codes.length > 0 && (
-        <div className="p-4 bg-orange-50/60 border border-orange-200/90 rounded-xl space-y-3">
-          <div className="flex items-center justify-between">
+      {/* Random Single-Code Rotation (Fair Spotlight for Multi-Code Programs) */}
+      {hasRotatingPool && activeCodeEntry && (
+        <div className="p-5 bg-orange-50/70 border border-orange-200 rounded-xl space-y-3 dark:bg-orange-950/20 dark:border-orange-900/60">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2">
-              <span className="font-bold text-stone-900 text-xs">Community Contributor Codes</span>
-              <span className="text-[11px] font-mono text-orange-950 bg-orange-100 px-2 py-0.5 rounded font-semibold">
-                {referral.alternative_codes.length} available
+              <span className="font-bold text-stone-900 text-xs dark:text-stone-100">Your Assigned Invite Code</span>
+              <span className="text-[11px] font-mono text-orange-950 bg-orange-100 px-2 py-0.5 rounded font-semibold dark:bg-orange-900/50 dark:text-orange-200">
+                Fair rotation · {codePool.length} active
               </span>
             </div>
-            <span className="text-[11px] text-stone-500 hidden sm:inline">Pick any active code to claim reward</span>
+            <button
+              type="button"
+              onClick={() => {
+                setActiveCodeEntry(pickRandomCode(codePool, activeCodeEntry.code));
+                setCopiedCodeValue(null);
+              }}
+              className="text-[11px] font-semibold text-orange-700 hover:text-orange-900 inline-flex items-center gap-1 cursor-pointer dark:text-orange-300 dark:hover:text-orange-100"
+            >
+              <Shuffle className="w-3 h-3" />
+              <span>Try another code</span>
+            </button>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-            {referral.alternative_codes.map((alt, idx) => {
-              const isCopied = copiedCodeValue === alt.code;
-              return (
-                <div
-                  key={idx}
-                  className="p-3 bg-white border border-stone-200 rounded-lg shadow-2xs flex items-center justify-between gap-2 hover:border-orange-300 transition-colors"
+          <div className="p-4 bg-white border border-orange-200 rounded-lg shadow-2xs flex flex-wrap items-center justify-between gap-3 dark:bg-stone-900 dark:border-stone-700">
+            <div className="space-y-1 min-w-0">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="font-mono font-bold text-lg tracking-wider text-orange-950 bg-orange-50 px-3 py-1 rounded-md border border-orange-200 select-all dark:bg-orange-950/40 dark:text-orange-200 dark:border-orange-800">
+                  {activeCodeEntry.code}
+                </span>
+                <Link
+                  to={`/contributors/${activeCodeEntry.submitted_by}`}
+                  className="text-xs text-stone-500 hover:text-orange-600 font-mono dark:text-stone-400"
                 >
-                  <div className="space-y-0.5 min-w-0">
-                    <div className="flex items-center gap-1.5">
-                      <span className="font-mono font-bold text-xs text-orange-950 bg-orange-50 px-2 py-0.5 rounded border border-orange-200 select-all">
-                        {alt.code}
-                      </span>
-                      <Link
-                        to={`/contributors/${alt.submitted_by}`}
-                        className="text-[11px] text-stone-500 hover:text-orange-600 font-mono truncate"
-                      >
-                        @{alt.submitted_by}
-                      </Link>
-                    </div>
-                    {alt.note && (
-                      <div className="text-[11px] text-stone-500 line-clamp-1">
-                        {alt.note}
-                      </div>
-                    )}
-                  </div>
-
-                  <button
-                    type="button"
-                    onClick={() => {
-                      navigator.clipboard.writeText(alt.code);
-                      setCopiedCodeValue(alt.code);
-                      setTimeout(() => setCopiedCodeValue(null), 2000);
-                    }}
-                    className="shrink-0 px-2.5 py-1 bg-white hover:bg-orange-50 text-orange-900 border border-stone-200 hover:border-orange-200 rounded text-xs font-semibold inline-flex items-center gap-1 cursor-pointer transition-colors"
-                  >
-                    {isCopied ? <Check className="w-3 h-3 text-emerald-600" /> : <Copy className="w-3 h-3 text-stone-500" />}
-                    <span>{isCopied ? 'Copied' : 'Copy'}</span>
-                  </button>
+                  by @{activeCodeEntry.submitted_by}
+                </Link>
+              </div>
+              {activeCodeEntry.note && (
+                <div className="text-xs text-stone-500 dark:text-stone-400">
+                  {activeCodeEntry.note}
                 </div>
-              );
-            })}
+              )}
+            </div>
+
+            <button
+              type="button"
+              onClick={() => {
+                navigator.clipboard.writeText(activeCodeEntry.code);
+                setCopiedCodeValue(activeCodeEntry.code);
+                setTimeout(() => setCopiedCodeValue(null), 2000);
+              }}
+              className="shrink-0 px-4 py-2 bg-orange-600 hover:bg-orange-700 text-white rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 cursor-pointer transition-colors"
+            >
+              {copiedCodeValue === activeCodeEntry.code ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
+              <span>{copiedCodeValue === activeCodeEntry.code ? 'Copied' : 'Copy Code'}</span>
+            </button>
           </div>
+
+          <p className="text-[11px] text-stone-500 dark:text-stone-400">
+            Only one random contributor code is shown per visit so every submitted code gets an equal spotlight.
+          </p>
+        </div>
+      )}
+
+      {/* Earnings Calculator for Hourly Programs (e.g. Kuro) */}
+      {referral.slug === 'kuro' && <EarningsCalculator />}
+
+      {/* Payout Methods */}
+      {referral.payout_methods && referral.payout_methods.length > 0 && (
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="text-[11px] font-mono text-stone-400">Payouts:</span>
+          {referral.payout_methods.map((method) => {
+            const meta = PAYOUT_META[method];
+            return (
+              <Link
+                key={method}
+                to={`/payout/${method}`}
+                className="px-2.5 py-1 rounded-md text-[11px] font-semibold bg-stone-100 hover:bg-orange-50 text-stone-700 hover:text-orange-700 border border-stone-200 hover:border-orange-200 transition-colors dark:bg-stone-800 dark:text-stone-200 dark:border-stone-700"
+              >
+                {meta ? meta.label : method}
+              </Link>
+            );
+          })}
         </div>
       )}
 

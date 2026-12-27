@@ -76,6 +76,13 @@
       },
       "minItems": 1
     },
+    "payout_methods": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["upi", "gift_card", "paypal", "ai_credits", "crypto", "cash", "discount", "other"]
+      }
+    },
     "official_website": {
       "type": "string",
       "format": "uri"

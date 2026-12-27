@@ -16,6 +16,9 @@ country:
   - GB
   - CA
   - AU
+payout_methods:
+  - upi
+  - cash
 official_website: https://trykuro.app
 reward:
   referrer: "₹100 bonus per active referral (after 1 hour of recording)"

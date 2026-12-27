@@ -11,6 +11,9 @@ subcategories:
 country:
   - IN
   - US
+payout_methods:
+  - discount
+  - gift_card
 official_website: https://buyhatke.com
 reward:
   referrer: "Instant points per order + Brand commissions"

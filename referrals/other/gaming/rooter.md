@@ -10,6 +10,9 @@ subcategories:
   - esports
 country:
   - IN
+payout_methods:
+  - gift_card
+  - other
 official_website: https://www.rooter.gg
 reward:
   referrer: "Up to ₹100 / Diamonds per verified friend"

@@ -13,6 +13,9 @@ country:
   - IN
   - GB
   - CA
+payout_methods:
+  - gift_card
+  - paypal
 official_website: https://www.joinhoney.com
 reward:
   referrer: "500 Honey Gold"

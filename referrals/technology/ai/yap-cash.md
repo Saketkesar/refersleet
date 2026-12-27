@@ -15,6 +15,8 @@ country:
   - CA
   - DE
   - AU
+payout_methods:
+  - gift_card
 official_website: https://yapcash.ai
 reward:
   referrer: "$5 gift card per 5 active users"

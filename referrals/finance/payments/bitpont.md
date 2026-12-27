@@ -9,6 +9,8 @@ subcategories:
   - payments
 country:
   - IN
+payout_methods:
+  - crypto
 official_website: https://www.bitpont.com/referrals/
 reward:
   referrer: "20% of qualifying fees received by Bitpont"

@@ -1,0 +1,40 @@
+name: Post New Offers to Telegram
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'generated/rss.xml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  telegram:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Post new RSS offers to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: npx tsx scripts/notify-telegram.ts
+
+      - name: Persist posted Telegram state
+        run: |
+          if [ -f generated/telegram-posted.json ] && ! git diff --quiet generated/telegram-posted.json 2>/dev/null || [ -n "$(git status --porcelain generated/telegram-posted.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add generated/telegram-posted.json
+            git commit -m "chore: update posted Telegram RSS state"
+            git push
+          fi

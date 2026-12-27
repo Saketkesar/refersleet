@@ -1,0 +1,14 @@
+name = "refersleet-votes"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGINS = "https://saketkesar.github.io,http://localhost:5173,http://127.0.0.1:5173"
+
+# Uncomment and replace database_id after running:
+#   npx wrangler d1 create refersleet-votes
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "refersleet-votes"
+# database_id = "YOUR_D1_DATABASE_ID"

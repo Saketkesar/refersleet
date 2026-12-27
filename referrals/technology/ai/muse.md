@@ -83,6 +83,8 @@ country:
   - CA
   - IN
   - GB
+payout_methods:
+  - ai_credits
 official_website: https://muse.ai
 reward:
   referrer: "1 billion Muse tokens"
@@ -134,36 +136,12 @@ redirect:
 
 Get **1 Billion Free Muse Tokens** when signing up for Meta's personal AI agent Muse.
 
----
-
-### Community Invite Codes (Choose Any):
-1. **`O8VAV4`** — Submitted by [@saketkesar](https://github.com/Saketkesar) *(Verified Active)*
-2. **`ZEP1V3`** — Submitted by [@535774696a-cpu](https://github.com/535774696a-cpu) *(Community Contributor)*
-3. **`B3NYLG`** — Submitted by [@midnightmichigan](https://github.com/midnightmichigan) *(Community Contributor)*
-4. **`AVL1VC`** — Submitted by [@shunshun2026](https://github.com/shunshun2026) *(Community Contributor)*
-5. **`O0TMAV`** — Submitted by [@hill-wwy](https://github.com/hill-wwy) *(Community Contributor)*
-6. **`ZV3R14`** — Submitted by [@chefyhalf](https://github.com/chefyhalf) *(Community Contributor)*
-7. **`2YBM8K`** — Submitted by [@eastar9630](https://github.com/eastar9630) *(Community Contributor)*
-8. **`1NA0ZA`** — Submitted by [@houdaguang](https://github.com/houdaguang) *(Community Contributor)*
-9. **`EK3ZVU`** — Submitted by [@abstractkevin92-dotcom](https://github.com/abstractkevin92-dotcom) *(Community Contributor)*
-10. **`FUMWN1`** — Submitted by [@haiwaiid20-art](https://github.com/haiwaiid20-art) *(Community Contributor)*
-11. **`ARKHZZ`** — Submitted by [@pdm0809](https://github.com/pdm0809) *(Community Contributor)*
-12. **`AO7N41`** — Submitted by [@AenfoSh](https://github.com/AenfoSh) *(Community Contributor)*
-13. **`KGDUUN`** — Submitted by [@jacker-nz](https://github.com/jacker-nz) *(Community Contributor)*
-14. **`0M1PO9`** — Submitted by [@jacker-nz](https://github.com/jacker-nz) *(Community Contributor)*
-15. **`JU3ZNI`** — Submitted by [@EternalEngineOS](https://github.com/EternalEngineOS) *(Community Contributor)*
-16. **`O7H609`** — Submitted by [@huadidd](https://github.com/huadidd) *(Community Contributor)*
-17. **`VVNV2C`** — Submitted by [@theartisian009-collab](https://github.com/theartisian009-collab) *(Community Contributor)*
-18. **`Y28OQF`** — Submitted by [@leopark-muse](https://github.com/leopark-muse) *(Community Contributor)*
-19. **`IBNIJX`** — Submitted by [@daiqnk](https://github.com/daiqnk) *(Community Contributor)*
-20. **`ZVU4AZ`** — Submitted by [@budidong17729-tech](https://github.com/budidong17729-tech) *(Community Contributor)*
-21. **`ITF1CU`** — Submitted by [@danboss4400-cloud](https://github.com/danboss4400-cloud) *(Community Contributor)*
-22. **`4DWX13`** — Submitted by [@danboss4400-cloud](https://github.com/danboss4400-cloud) *(Community Contributor)*
-23. **`CQMXMR`** — Submitted by [@gate50505](https://github.com/gate50505) *(Community Contributor)*
+Refersleet rotates all active community contributor codes fairly — **one random invite code is displayed on each visit** so every contributor gets an equal spotlight.
 
 ---
 
 ### How to Claim:
 1. Join Muse at [muse.ai/join](https://muse.ai/join).
 2. Within 48 hours of creating your account, go to **Settings** → **General**.
-3. Under **Usage / Invitations**, enter invite code **`O8VAV4`**, **`ZEP1V3`**, **`B3NYLG`**, **`AVL1VC`**, **`O0TMAV`**, **`ZV3R14`**, **`2YBM8K`**, **`1NA0ZA`**, **`EK3ZVU`**, **`FUMWN1`**, **`ARKHZZ`**, **`AO7N41`**, **`KGDUUN`**, **`0M1PO9`**, **`JU3ZNI`**, **`O7H609`**, **`VVNV2C`**, **`Y28OQF`**, **`IBNIJX`**, **`ZVU4AZ`**, **`ITF1CU`**, **`4DWX13`**, or **`CQMXMR`** to claim **1,000,000,000 free tokens** instantly!
+3. Copy your assigned invite code from the card above and enter it under **Usage / Invitations** to claim **1,000,000,000 free tokens** instantly!
+4. If a code has reached its 30-use limit, click **Try another code** to rotate to a fresh community code.

@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @layer base {
   :root {
     --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -7,18 +9,32 @@
   }
 
   html, body {
-    background-color: #FFFFFF !important;
-    color: #18181B !important;
+    background-color: #FFFFFF;
+    color: #18181B;
     font-family: var(--font-sans);
     letter-spacing: -0.015em;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
+  html.dark, html.dark body {
+    background-color: #0C0A09;
+    color: #F5F5F4;
+  }
+
   h1, h2, h3, h4, h5, h6 {
     color: #09090B;
     font-weight: 700;
     letter-spacing: -0.03em;
+  }
+
+  html.dark h1,
+  html.dark h2,
+  html.dark h3,
+  html.dark h4,
+  html.dark h5,
+  html.dark h6 {
+    color: #FAFAF9;
   }
 }
 

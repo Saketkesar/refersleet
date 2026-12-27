@@ -10,6 +10,9 @@ subcategories:
   - rewards
 country:
   - IN
+payout_methods:
+  - upi
+  - gift_card
 official_website: https://pollpe.app
 reward:
   referrer: "100 PollPe Coins (₹10) + Referral bonuses"

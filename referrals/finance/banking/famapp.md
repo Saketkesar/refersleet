@@ -10,6 +10,9 @@ subcategories:
   - upi
 country:
   - IN
+payout_methods:
+  - upi
+  - cash
 official_website: https://www.famapp.in
 reward:
   referrer: "₹20 FamCash per friend"
