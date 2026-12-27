@@ -510,7 +510,7 @@ export const ReferralDetailPage: React.FC = () => {
                   <a href={imgUrl} target="_blank" rel="noopener noreferrer" className="block relative">
                     <img
                       src={imgUrl}
-                        alt={`${referral.name} image ${idx + 1}`}
+                      alt={`${referral.name} image ${idx + 1}`}
                       className="w-full h-auto object-cover max-h-80 hover:opacity-95 transition-opacity"
                     />
                     <div className="absolute bottom-2 right-2 bg-stone-900/80 backdrop-blur-xs text-white text-[11px] px-2 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1 font-mono">

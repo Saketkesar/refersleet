@@ -25,9 +25,6 @@ alternative_codes:
   - code: 2YBM8K
     submitted_by: eastar9630
     note: Community contributor code (1 billion free tokens for both sides)
-  - code: BLTW57
-    submitted_by: MrWrecks
-    note: Community contributor code (1 billion free tokens for both sides, 29 uses remaining)
   - code: 1NA0ZA
     submitted_by: houdaguang
     note: Community contributor code (1 billion free tokens for both sides, 29 uses remaining)
@@ -61,6 +58,21 @@ alternative_codes:
   - code: Y28OQF
     submitted_by: leopark-muse
     note: Community contributor code (1 billion free tokens for both sides, 22 uses left)
+  - code: IBNIJX
+    submitted_by: daiqnk
+    note: Community contributor code (1 billion free tokens for both sides)
+  - code: ZVU4AZ
+    submitted_by: budidong17729-tech
+    note: Community contributor code (1 billion free tokens for both sides, 30 uses remaining)
+  - code: ITF1CU
+    submitted_by: danboss4400-cloud
+    note: Community contributor code (1 billion free tokens for both sides, 24 uses remaining)
+  - code: 4DWX13
+    submitted_by: danboss4400-cloud
+    note: Community contributor code (1 billion free tokens for both sides, 30 uses remaining)
+  - code: CQMXMR
+    submitted_by: gate50505
+    note: Community contributor code (1 billion free tokens for both sides, 28 uses remaining)
 status: active
 category:
   - technology
@@ -83,7 +95,7 @@ eligibility:
 requirements:
   - Sign up for Muse at https://muse.ai/join
   - Open Settings → General inside the Muse app/dashboard
-  - Enter either community code O8VAV4, ZEP1V3, B3NYLG, AVL1VC, O0TMAV, ZV3R14, 2YBM8K, BLTW57, 1NA0ZA, EK3ZVU, FUMWN1, ARKHZZ, AO7N41, KGDUUN, 0M1PO9, JU3ZNI, O7H609, VVNV2C, or Y28OQF under Claim Invitation to receive 1 billion free Muse tokens
+  - Enter either community code O8VAV4, ZEP1V3, B3NYLG, AVL1VC, O0TMAV, ZV3R14, 2YBM8K, 1NA0ZA, EK3ZVU, FUMWN1, ARKHZZ, AO7N41, KGDUUN, 0M1PO9, JU3ZNI, O7H609, VVNV2C, Y28OQF, IBNIJX, ZVU4AZ, ITF1CU, 4DWX13, or CQMXMR under Claim Invitation to receive 1 billion free Muse tokens
 terms_url: https://muse.ai
 submitted_by:
   username: saketkesar
@@ -108,9 +120,9 @@ screenshots:
   - https://lookaside.fbsbx.com/elementpath/media/?media_id=878166652047061&version=1789771377&transcode_extension=webp
   - https://saketkesar.github.io/refersleet/images/referrals/muse-settings.png
 description: |
-  Take a look at Muse – your personal AI agent from Meta. Redeem community codes O8VAV4, ZEP1V3, B3NYLG, AVL1VC, O0TMAV, ZV3R14, 2YBM8K, BLTW57, 1NA0ZA, EK3ZVU, FUMWN1, ARKHZZ, AO7N41, KGDUUN, 0M1PO9, JU3ZNI, O7H609, VVNV2C, or Y28OQF in Settings within 48 hours of joining and both sides receive 1 billion free Muse tokens added to their balance for AI generation and assistance.
+  Take a look at Muse – your personal AI agent from Meta. Redeem community codes O8VAV4, ZEP1V3, B3NYLG, AVL1VC, O0TMAV, ZV3R14, 2YBM8K, 1NA0ZA, EK3ZVU, FUMWN1, ARKHZZ, AO7N41, KGDUUN, 0M1PO9, JU3ZNI, O7H609, VVNV2C, Y28OQF, IBNIJX, ZVU4AZ, ITF1CU, 4DWX13, or CQMXMR in Settings within 48 hours of joining and both sides receive 1 billion free Muse tokens added to their balance for AI generation and assistance.
 notes: |
-  In Settings -> General, you can verify your active token balance and claim your invitation code. Ensure you enter code O8VAV4, ZEP1V3, B3NYLG, AVL1VC, O0TMAV, ZV3R14, 2YBM8K, BLTW57, 1NA0ZA, EK3ZVU, FUMWN1, ARKHZZ, AO7N41, KGDUUN, 0M1PO9, JU3ZNI, O7H609, VVNV2C, or Y28OQF within 48 hours of creating your account.
+  In Settings -> General, you can verify your active token balance and claim your invitation code. Ensure you enter code O8VAV4, ZEP1V3, B3NYLG, AVL1VC, O0TMAV, ZV3R14, 2YBM8K, 1NA0ZA, EK3ZVU, FUMWN1, ARKHZZ, AO7N41, KGDUUN, 0M1PO9, JU3ZNI, O7H609, VVNV2C, Y28OQF, IBNIJX, ZVU4AZ, ITF1CU, 4DWX13, or CQMXMR within 48 hours of creating your account.
 redirect:
   redirect_slug: muse
   disclosure_required: true
@@ -132,22 +144,26 @@ Get **1 Billion Free Muse Tokens** when signing up for Meta's personal AI agent 
 5. **`O0TMAV`** — Submitted by [@hill-wwy](https://github.com/hill-wwy) *(Community Contributor)*
 6. **`ZV3R14`** — Submitted by [@chefyhalf](https://github.com/chefyhalf) *(Community Contributor)*
 7. **`2YBM8K`** — Submitted by [@eastar9630](https://github.com/eastar9630) *(Community Contributor)*
-8. **`BLTW57`** — Submitted by [@MrWrecks](https://github.com/MrWrecks) *(Community Contributor)*
-9. **`1NA0ZA`** — Submitted by [@houdaguang](https://github.com/houdaguang) *(Community Contributor)*
-10. **`EK3ZVU`** — Submitted by [@abstractkevin92-dotcom](https://github.com/abstractkevin92-dotcom) *(Community Contributor)*
-11. **`FUMWN1`** — Submitted by [@haiwaiid20-art](https://github.com/haiwaiid20-art) *(Community Contributor)*
-12. **`ARKHZZ`** — Submitted by [@pdm0809](https://github.com/pdm0809) *(Community Contributor)*
-13. **`AO7N41`** — Submitted by [@AenfoSh](https://github.com/AenfoSh) *(Community Contributor)*
-14. **`KGDUUN`** — Submitted by [@jacker-nz](https://github.com/jacker-nz) *(Community Contributor)*
-15. **`0M1PO9`** — Submitted by [@jacker-nz](https://github.com/jacker-nz) *(Community Contributor)*
-16. **`JU3ZNI`** — Submitted by [@EternalEngineOS](https://github.com/EternalEngineOS) *(Community Contributor)*
-17. **`O7H609`** — Submitted by [@huadidd](https://github.com/huadidd) *(Community Contributor)*
-18. **`VVNV2C`** — Submitted by [@theartisian009-collab](https://github.com/theartisian009-collab) *(Community Contributor)*
-19. **`Y28OQF`** — Submitted by [@leopark-muse](https://github.com/leopark-muse) *(Community Contributor)*
+8. **`1NA0ZA`** — Submitted by [@houdaguang](https://github.com/houdaguang) *(Community Contributor)*
+9. **`EK3ZVU`** — Submitted by [@abstractkevin92-dotcom](https://github.com/abstractkevin92-dotcom) *(Community Contributor)*
+10. **`FUMWN1`** — Submitted by [@haiwaiid20-art](https://github.com/haiwaiid20-art) *(Community Contributor)*
+11. **`ARKHZZ`** — Submitted by [@pdm0809](https://github.com/pdm0809) *(Community Contributor)*
+12. **`AO7N41`** — Submitted by [@AenfoSh](https://github.com/AenfoSh) *(Community Contributor)*
+13. **`KGDUUN`** — Submitted by [@jacker-nz](https://github.com/jacker-nz) *(Community Contributor)*
+14. **`0M1PO9`** — Submitted by [@jacker-nz](https://github.com/jacker-nz) *(Community Contributor)*
+15. **`JU3ZNI`** — Submitted by [@EternalEngineOS](https://github.com/EternalEngineOS) *(Community Contributor)*
+16. **`O7H609`** — Submitted by [@huadidd](https://github.com/huadidd) *(Community Contributor)*
+17. **`VVNV2C`** — Submitted by [@theartisian009-collab](https://github.com/theartisian009-collab) *(Community Contributor)*
+18. **`Y28OQF`** — Submitted by [@leopark-muse](https://github.com/leopark-muse) *(Community Contributor)*
+19. **`IBNIJX`** — Submitted by [@daiqnk](https://github.com/daiqnk) *(Community Contributor)*
+20. **`ZVU4AZ`** — Submitted by [@budidong17729-tech](https://github.com/budidong17729-tech) *(Community Contributor)*
+21. **`ITF1CU`** — Submitted by [@danboss4400-cloud](https://github.com/danboss4400-cloud) *(Community Contributor)*
+22. **`4DWX13`** — Submitted by [@danboss4400-cloud](https://github.com/danboss4400-cloud) *(Community Contributor)*
+23. **`CQMXMR`** — Submitted by [@gate50505](https://github.com/gate50505) *(Community Contributor)*
 
 ---
 
 ### How to Claim:
 1. Join Muse at [muse.ai/join](https://muse.ai/join).
 2. Within 48 hours of creating your account, go to **Settings** → **General**.
-3. Under **Usage / Invitations**, enter invite code **`O8VAV4`**, **`ZEP1V3`**, **`B3NYLG`**, **`AVL1VC`**, **`O0TMAV`**, **`ZV3R14`**, **`2YBM8K`**, **`BLTW57`**, **`1NA0ZA`**, **`EK3ZVU`**, **`FUMWN1`**, **`ARKHZZ`**, **`AO7N41`**, **`KGDUUN`**, **`0M1PO9`**, **`JU3ZNI`**, **`O7H609`**, **`VVNV2C`**, or **`Y28OQF`** to claim **1,000,000,000 free tokens** instantly!
+3. Under **Usage / Invitations**, enter invite code **`O8VAV4`**, **`ZEP1V3`**, **`B3NYLG`**, **`AVL1VC`**, **`O0TMAV`**, **`ZV3R14`**, **`2YBM8K`**, **`1NA0ZA`**, **`EK3ZVU`**, **`FUMWN1`**, **`ARKHZZ`**, **`AO7N41`**, **`KGDUUN`**, **`0M1PO9`**, **`JU3ZNI`**, **`O7H609`**, **`VVNV2C`**, **`Y28OQF`**, **`IBNIJX`**, **`ZVU4AZ`**, **`ITF1CU`**, **`4DWX13`**, or **`CQMXMR`** to claim **1,000,000,000 free tokens** instantly!

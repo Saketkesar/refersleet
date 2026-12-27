@@ -226,7 +226,7 @@
     "requirements": [
       "Sign up for Muse at https://muse.ai/join",
       "Open Settings → General inside the Muse app/dashboard",
-      "Enter either community code O8VAV4, ZEP1V3, B3NYLG, AVL1VC, O0TMAV, ZV3R14, 2YBM8K, BLTW57, 1NA0ZA, EK3ZVU, FUMWN1, ARKHZZ, AO7N41, KGDUUN, 0M1PO9, JU3ZNI, O7H609, VVNV2C, or Y28OQF under Claim Invitation to receive 1 billion free Muse tokens"
+      "Enter either community code O8VAV4, ZEP1V3, B3NYLG, AVL1VC, O0TMAV, ZV3R14, 2YBM8K, 1NA0ZA, EK3ZVU, FUMWN1, ARKHZZ, AO7N41, KGDUUN, 0M1PO9, JU3ZNI, O7H609, VVNV2C, Y28OQF, IBNIJX, ZVU4AZ, ITF1CU, 4DWX13, or CQMXMR under Claim Invitation to receive 1 billion free Muse tokens"
     ],
     "terms_url": "https://muse.ai",
     "submitted_by": {
@@ -255,7 +255,7 @@
       "https://lookaside.fbsbx.com/elementpath/media/?media_id=878166652047061&version=1789771377&transcode_extension=webp",
       "https://saketkesar.github.io/refersleet/images/referrals/muse-settings.png"
     ],
-    "description": "Take a look at Muse – your personal AI agent from Meta. Redeem community codes O8VAV4, ZEP1V3, B3NYLG, AVL1VC, O0TMAV, ZV3R14, 2YBM8K, BLTW57, 1NA0ZA, EK3ZVU, FUMWN1, ARKHZZ, AO7N41, KGDUUN, 0M1PO9, JU3ZNI, O7H609, VVNV2C, or Y28OQF in Settings within 48 hours of joining and both sides receive 1 billion free Muse tokens added to their balance for AI generation and assistance.\n"
+    "description": "Take a look at Muse – your personal AI agent from Meta. Redeem community codes O8VAV4, ZEP1V3, B3NYLG, AVL1VC, O0TMAV, ZV3R14, 2YBM8K, 1NA0ZA, EK3ZVU, FUMWN1, ARKHZZ, AO7N41, KGDUUN, 0M1PO9, JU3ZNI, O7H609, VVNV2C, Y28OQF, IBNIJX, ZVU4AZ, ITF1CU, 4DWX13, or CQMXMR in Settings within 48 hours of joining and both sides receive 1 billion free Muse tokens added to their balance for AI generation and assistance.\n"
   },
   {
     "id": "yap-cash",
@@ -566,6 +566,60 @@
       "https://iili.io/nX6D8Rn.png"
     ],
     "description": "Zulti is a 100% free-to-play gaming rewards platform where users spin wheels, earn gems, and enter USD draws for real cash prizes. Join via code 79UJUHG94T for 30 XP, 200 gems, and a free play worth up to $10.\n"
+  },
+  {
+    "id": "pepehost",
+    "name": "PepeHost",
+    "slug": "pepehost",
+    "status": "active",
+    "category": [
+      "other"
+    ],
+    "subcategories": [
+      "gaming"
+    ],
+    "country": [
+      "PL",
+      "DE"
+    ],
+    "official_website": "https://pepehost.eu/en/",
+    "reward": {
+      "referrer": "None, this is a public promo code",
+      "referred_user": "+10% extra balance on every top-up",
+      "type": "discount",
+      "description": "Enter the public code PEPEHOST10 when topping up your PepeHost balance and get 10% extra balance on every top-up. No expiry and no usage limit."
+    },
+    "eligibility": [
+      "Anyone with a PepeHost account",
+      "Works for new and existing customers"
+    ],
+    "requirements": [
+      "Create an account on PepeHost",
+      "Enter the code PEPEHOST10 when you top up your balance"
+    ],
+    "terms_url": "https://pepehost.eu/docs/Terms-of-Service.pdf",
+    "submitted_by": {
+      "username": "pepehostpl",
+      "display_name": "PepeHost",
+      "avatar": "https://avatars.githubusercontent.com/u/347539569?v=4"
+    },
+    "submitted_at": "2026-12-22",
+    "last_verified": "2026-12-22",
+    "verification": {
+      "status": "unverified",
+      "working_votes": 0,
+      "not_working_votes": 0,
+      "reward_changed_votes": 0,
+      "confidence": 0
+    },
+    "tags": [
+      "gaming",
+      "minecraft",
+      "server-hosting",
+      "promo-code"
+    ],
+    "screenshots": [],
+    "description": "PepeHost is a Minecraft server hosting (Java and Bedrock) with servers in Germany and Poland and a Pterodactyl panel. New users can try a 7-day free test server.\n"
   },
   {
     "id": "rooter",

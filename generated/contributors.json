@@ -438,5 +438,27 @@
     "valid_reports": 0,
     "markdown_content": "# Bitpont\n\nBitpont operates the [referral program](https://www.bitpont.com/referrals/) and can earn fees on eligible routes.",
     "source_file": "contributors/bitpont.md"
+  },
+  {
+    "username": "pepehostpl",
+    "display_name": "PepeHost",
+    "avatar": "https://avatars.githubusercontent.com/u/347539569?v=4",
+    "github_url": "https://github.com/pepehostpl",
+    "bio": "Owner of PepeHost, a Minecraft server hosting.",
+    "joined_at": "2026-12-22",
+    "links": {
+      "github": "https://github.com/pepehostpl"
+    },
+    "reputation": 10,
+    "rank": 20,
+    "badges": [
+      "First Contribution"
+    ],
+    "approved_submissions": 1,
+    "verified_submissions": 0,
+    "reports_submitted": 0,
+    "valid_reports": 0,
+    "markdown_content": "# pepehostpl\n\nOwner of PepeHost, a Minecraft server hosting.",
+    "source_file": "contributors/pepehostpl.md"
   }
 ]
