@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { useData } from '../context/DataContext';
 import { VerificationVoting } from '../components/common/VerificationVoting';
+import { CommentsSection } from '../components/common/CommentsSection';
 import { EarningsCalculator } from '../components/common/EarningsCalculator';
 import { isVerified, verificationLabel } from '../utils/verification';
 import { getCodePool, pickRandomCode } from '../lib/codes';
@@ -583,6 +584,7 @@ export const ReferralDetailPage: React.FC = () => {
 
       {/* Community Verification Voting Box */}
       <VerificationVoting referral={referral} />
+      <CommentsSection slug={referral.slug} />
 
     </div>
   );

@@ -69,6 +69,24 @@ async function getSummary(db, slug) {
   };
 }
 
+async function getComments(db, slug) {
+  const result = await db
+    .prepare(
+      `SELECT id, author, body, created_at
+       FROM comments
+       WHERE slug = ?
+       ORDER BY created_at DESC, id DESC
+       LIMIT 50`
+    )
+    .bind(slug)
+    .all();
+
+  return {
+    slug,
+    comments: result?.results || [],
+  };
+}
+
 export default {
   async fetch(request, env) {
     const headers = corsHeaders(request, env);
@@ -86,6 +104,76 @@ export default {
 
     if (!env.DB) {
       return json({ error: 'D1 database binding (DB) not configured' }, 503, headers);
+    }
+
+    const commentMatch = path.match(/^\/comments\/([^/]+)$/);
+    if (commentMatch) {
+      const slug = decodeURIComponent(commentMatch[1]).toLowerCase();
+      if (!SLUG_RE.test(slug)) {
+        return json({ error: 'Invalid slug' }, 400, headers);
+      }
+
+      if (request.method === 'GET') {
+        const data = await getComments(env.DB, slug);
+        return json(data, 200, headers);
+      }
+
+      if (request.method === 'POST') {
+        let body;
+        try {
+          body = await request.json();
+        } catch {
+          return json({ error: 'Invalid JSON' }, 400, headers);
+        }
+
+        // Honeypot spam trap
+        if (body?.website) {
+          return json({ error: 'Rejected' }, 400, headers);
+        }
+
+        const rawAuthor = String(body?.author || 'Anonymous').trim();
+        const author = (rawAuthor || 'Anonymous').slice(0, 40);
+        const text = String(body?.body || '').trim();
+        if (text.length < 3 || text.length > 500) {
+          return json({ error: 'Comment must be between 3 and 500 characters.' }, 400, headers);
+        }
+
+        const ip = request.headers.get('CF-Connecting-IP') || '0.0.0.0';
+        const ua = request.headers.get('User-Agent') || 'unknown';
+        const okCaptcha = await verifyTurnstile(body?.turnstileToken, ip, env.TURNSTILE_SECRET);
+        if (!okCaptcha) {
+          return json({ error: 'Captcha verification failed' }, 403, headers);
+        }
+
+        const voteDay = new Date().toISOString().slice(0, 10);
+        const salt = env.VOTE_SALT || 'refersleet-v1';
+        const voterHash = await sha256Hex(`${salt}:${voteDay}:${ip}:${ua}`);
+
+        // Simple per-visitor daily rate limit (5 comments/day per slug)
+        const countRow = await env.DB
+          .prepare(
+            `SELECT COUNT(*) AS cnt FROM comments
+             WHERE slug = ? AND voter_hash = ? AND vote_day = ?`
+          )
+          .bind(slug, voterHash, voteDay)
+          .first();
+        if (Number(countRow?.cnt || 0) >= 5) {
+          return json({ error: 'Daily comment limit reached for this page.' }, 429, headers);
+        }
+
+        await env.DB
+          .prepare(
+            `INSERT INTO comments (slug, author, body, voter_hash, vote_day)
+             VALUES (?, ?, ?, ?, ?)`
+          )
+          .bind(slug, author, text, voterHash, voteDay)
+          .run();
+
+        const data = await getComments(env.DB, slug);
+        return json(data, 201, headers);
+      }
+
+      return json({ error: 'Method not allowed' }, 405, headers);
     }
 
     const match = path.match(/^\/votes\/([^/]+)$/);
