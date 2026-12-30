@@ -73,6 +73,9 @@ alternative_codes:
   - code: CQMXMR
     submitted_by: gate50505
     note: Community contributor code (1 billion free tokens for both sides, 28 uses remaining)
+  - code: RNTWSC
+    submitted_by: 100sinida-droid
+    note: My own referral code (disclosure: I may benefit when it is used)
 status: active
 category:
   - technology
@@ -145,3 +148,5 @@ Refersleet rotates all active community contributor codes fairly — **one rando
 2. Within 48 hours of creating your account, go to **Settings** → **General**.
 3. Copy your assigned invite code from the card above and enter it under **Usage / Invitations** to claim **1,000,000,000 free tokens** instantly!
 4. If a code has reached its 30-use limit, click **Try another code** to rotate to a fresh community code.
+
+  - 
