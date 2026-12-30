@@ -75,7 +75,7 @@ alternative_codes:
     note: Community contributor code (1 billion free tokens for both sides, 28 uses remaining)
   - code: RNTWSC
     submitted_by: 100sinida-droid
-    note: My own referral code (disclosure: I may benefit when it is used)
+    note: My own referral code - disclosure, I may benefit when it is used
 status: active
 category:
   - technology
