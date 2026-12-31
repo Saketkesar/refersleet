@@ -73,7 +73,10 @@ alternative_codes:
   - code: CQMXMR
     submitted_by: gate50505
     note: Community contributor code (1 billion free tokens for both sides, 28 uses remaining)
-status: active
+      - code: ZF8KFX
+        submitted_by: bponghogan
+   note: Community contributor code (1 billion free tokens for both sides, 20 uses remaining)
+    status: active
 category:
   - technology
 subcategories:
