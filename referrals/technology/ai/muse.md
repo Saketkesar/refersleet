@@ -73,10 +73,12 @@ alternative_codes:
   - code: CQMXMR
     submitted_by: gate50505
     note: Community contributor code (1 billion free tokens for both sides, 28 uses remaining)
-  - code: 5G55Z3
+  - code: RNTWSC
     submitted_by: 100sinida-droid
-    note: "[Ad] Owner's own Muse invite code; redeeming may reward both inviter and invitee per Muse invite terms"
-    
+    note: My own referral code - disclosure, I may benefit when it is used
+  - code: DEESQ7
+    submitted_by: whoqo88-gif
+    note: Community contributor code (1 billion free tokens for both sides, 13 uses left; redeem in Settings within 48 hours of sign-up)
 status: active
 category:
   - technology
