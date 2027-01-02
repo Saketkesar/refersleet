@@ -36,17 +36,17 @@ export const DataProvider: React.FC<{ children: React.ReactNode }> = ({ children
   });
 
   const [userVotes, setUserVotes] = useState<Record<string, 'working' | 'not_working' | 'reward_changed'>>(() => {
-    const saved = localStorage.getItem('refersleet_user_votes_v2');
+    const saved = (typeof localStorage === 'undefined' ? null : localStorage.getItem('refersleet_user_votes_v2'));
     return saved ? JSON.parse(saved) : {};
   });
 
   const [reports, setReports] = useState<IssueReport[]>(() => {
-    const saved = localStorage.getItem('refersleet_reports_v2');
+    const saved = (typeof localStorage === 'undefined' ? null : localStorage.getItem('refersleet_reports_v2'));
     return saved ? JSON.parse(saved) : [];
   });
 
   const [pendingSubmissions, setPendingSubmissions] = useState<SubmissionItem[]>(() => {
-    const saved = localStorage.getItem('refersleet_submissions_v2');
+    const saved = (typeof localStorage === 'undefined' ? null : localStorage.getItem('refersleet_submissions_v2'));
     return saved ? JSON.parse(saved) : [];
   });
 

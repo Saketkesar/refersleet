@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import path from 'path';
 
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   base: '/refersleet/',
   plugins: [react(), tailwindcss()],
   resolve: {
@@ -18,11 +18,11 @@ export default defineConfig({
     cssMinify: true,
     rollupOptions: {
       output: {
-        manualChunks: {
+        manualChunks: isSsrBuild ? undefined : {
           vendor: ['react', 'react-dom', 'react-router-dom'],
           icons: ['lucide-react']
         }
       }
     }
   }
-});
+}));

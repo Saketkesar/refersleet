@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight, BookOpen } from 'lucide-react';
 import { EarningsCalculator } from '../components/common/EarningsCalculator';
@@ -46,33 +46,27 @@ export const GuidesPage: React.FC = () => {
   const { slug } = useParams<{ slug?: string }>();
   const activeGuide = slug ? GUIDES.find((g) => g.slug === slug) : null;
 
-  useEffect(() => {
-    document.title = activeGuide
-      ? `${activeGuide.title} | Refersleet`
-      : 'Tested Referral Guides | Refersleet';
-  }, [activeGuide]);
-
   if (activeGuide) {
     return (
       <article className="max-w-3xl mx-auto px-4 sm:px-6 py-10 space-y-6">
         <Link
-          to="/guides"
-          className="inline-flex items-center gap-1 text-xs text-stone-500 hover:text-stone-900 font-mono"
+          to="/guides/"
+          className="inline-flex items-center gap-1 text-sm text-muted hover:text-ink"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
           <span>refersleet / guides</span>
         </Link>
 
         <header className="space-y-2">
-          <div className="flex items-center gap-2 text-[11px] font-mono text-stone-500">
+          <div className="flex items-center gap-2 text-xs text-muted">
             <span>{activeGuide.readTime}</span>
             <span>·</span>
             <span>Updated {activeGuide.updatedAt}</span>
           </div>
-          <h1 className="text-3xl font-bold text-stone-900 dark:text-stone-100">
+          <h1 className="text-3xl font-bold text-ink">
             {activeGuide.title}
           </h1>
-          <p className="text-sm text-stone-600 leading-relaxed dark:text-stone-400">
+          <p className="text-sm text-soft leading-relaxed">
             {activeGuide.summary}
           </p>
         </header>
@@ -81,12 +75,12 @@ export const GuidesPage: React.FC = () => {
           {activeGuide.sections.map((section) => (
             <section
               key={section.heading}
-              className="p-5 bg-white border border-stone-200 rounded-xl space-y-1.5 dark:bg-stone-900 dark:border-stone-800"
+              className="p-5 bg-page border border-line rounded-xl space-y-1.5"
             >
-              <h2 className="text-base font-bold text-stone-900 dark:text-stone-100">
+              <h2 className="text-base font-bold text-ink">
                 {section.heading}
               </h2>
-              <p className="text-sm text-stone-600 leading-relaxed dark:text-stone-300">
+              <p className="text-sm text-soft leading-relaxed">
                 {section.body}
               </p>
             </section>
@@ -97,15 +91,15 @@ export const GuidesPage: React.FC = () => {
 
         <div className="flex flex-wrap items-center gap-3 pt-2">
           <Link
-            to={`/referrals/${activeGuide.relatedSlug}`}
-            className="notion-btn-orange px-4 py-2 text-xs inline-flex items-center gap-1.5"
+            to={`/referrals/${activeGuide.relatedSlug}/`}
+            className="btn btn-primary px-4 py-2 text-sm inline-flex items-center gap-1.5"
           >
             <span>Open {activeGuide.relatedSlug} listing</span>
             <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
           <Link
-            to="/compare/kuro-vs-chatwait"
-            className="notion-btn-white px-4 py-2 text-xs"
+            to="/compare/kuro-vs-chatwait/"
+            className="btn btn-secondary px-4 py-2 text-sm"
           >
             Compare Kuro vs Chatwait
           </Link>
@@ -117,14 +111,14 @@ export const GuidesPage: React.FC = () => {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10 space-y-6">
       <div className="space-y-2">
-        <div className="inline-flex items-center gap-1.5 text-xs font-mono text-orange-600">
+        <div className="inline-flex items-center gap-1.5 text-sm text-brand">
           <BookOpen className="w-3.5 h-3.5" />
           <span>Tested Guides</span>
         </div>
-        <h1 className="text-3xl font-bold text-stone-900 dark:text-stone-100">
+        <h1 className="text-3xl font-bold text-ink">
           Real Payout Guides
         </h1>
-        <p className="text-sm text-stone-600 dark:text-stone-400">
+        <p className="text-sm text-soft">
           Honest step-by-step walkthroughs covering eligibility, minimum cashouts, and what actually gets paid.
         </p>
       </div>
@@ -133,17 +127,17 @@ export const GuidesPage: React.FC = () => {
         {GUIDES.map((guide) => (
           <Link
             key={guide.slug}
-            to={`/guides/${guide.slug}`}
-            className="notion-card p-5 block space-y-2"
+            to={`/guides/${guide.slug}/`}
+            className="border border-line rounded-lg p-5 block space-y-2"
           >
-            <div className="flex items-center justify-between text-[11px] font-mono text-stone-400">
+            <div className="flex items-center justify-between text-xs text-muted">
               <span>{guide.readTime}</span>
               <span>Updated {guide.updatedAt}</span>
             </div>
-            <h2 className="text-lg font-bold text-stone-900 dark:text-stone-100">
+            <h2 className="text-lg font-bold text-ink">
               {guide.title}
             </h2>
-            <p className="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">
+            <p className="text-sm text-soft leading-relaxed">
               {guide.summary}
             </p>
           </Link>

@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
 import { useData } from '../context/DataContext';
-import { ReferralCard } from '../components/common/ReferralCard';
+import { ProgramList } from '../components/common/ProgramList';
 
 export const CategoryDetailPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -14,8 +14,8 @@ export const CategoryDetailPage: React.FC = () => {
   if (!category) {
     return (
       <div className="max-w-3xl mx-auto px-4 py-20 text-center space-y-3">
-        <h2 className="text-xl font-bold text-stone-900">Category Not Found</h2>
-        <Link to="/explore" className="notion-btn-white inline-block px-3 py-1.5 text-xs">
+        <h2 className="text-xl font-bold text-ink">Category Not Found</h2>
+        <Link to="/explore/" className="btn btn-secondary inline-block px-3 py-1.5 text-sm">
           Back to Directory
         </Link>
       </div>
@@ -30,34 +30,34 @@ export const CategoryDetailPage: React.FC = () => {
   });
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10 space-y-8">
+    <div className="max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-8">
       
       <div>
         <Link
-          to="/explore"
-          className="inline-flex items-center gap-1 text-xs text-stone-500 hover:text-stone-900 font-mono transition-colors"
+          to="/explore/"
+          className="inline-flex items-center gap-1 text-sm text-muted hover:text-ink transition-colors"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
-          <span>refersleet / categories</span>
+          <span>All programs</span>
         </Link>
       </div>
 
-      <div className="p-6 bg-white border border-stone-200 rounded-xl space-y-3">
-        <h1 className="text-2xl font-bold text-stone-900 font-heading">
+      <div className="p-6 bg-page border border-line rounded-xl space-y-3">
+        <h1 className="text-2xl font-bold text-ink font-heading">
           {category.name} Referrals
         </h1>
-        <p className="text-xs sm:text-sm text-stone-600">
+        <p className="text-sm sm:text-sm text-soft">
           {category.description}
         </p>
 
         {category.subcategories && category.subcategories.length > 0 && (
-          <div className="flex flex-wrap items-center gap-1.5 pt-2 border-t border-stone-100 text-xs">
+          <div className="flex flex-wrap items-center gap-1.5 pt-2 border-t border-line text-sm">
             <button
               onClick={() => setSelectedSubcategory('')}
               className={`px-2.5 py-1 rounded-md transition-colors ${
                 selectedSubcategory === ''
-                  ? 'bg-stone-900 text-white font-medium'
-                  : 'bg-stone-100 text-stone-600 hover:bg-stone-200'
+                  ? 'bg-ink text-page font-medium'
+                  : 'bg-panel text-soft hover:bg-line'
               }`}
             >
               All
@@ -69,8 +69,8 @@ export const CategoryDetailPage: React.FC = () => {
                 onClick={() => setSelectedSubcategory(selectedSubcategory === (sub.slug || sub.id) ? '' : (sub.slug || sub.id))}
                 className={`px-2.5 py-1 rounded-md transition-colors ${
                   selectedSubcategory === (sub.slug || sub.id)
-                    ? 'bg-stone-900 text-white font-medium'
-                    : 'bg-stone-100 text-stone-600 hover:bg-stone-200'
+                    ? 'bg-ink text-page font-medium'
+                    : 'bg-panel text-soft hover:bg-line'
                 }`}
               >
                 {sub.name}
@@ -82,15 +82,11 @@ export const CategoryDetailPage: React.FC = () => {
 
       {/* Referral Cards */}
       <div className="space-y-4">
-        <div className="text-xs text-stone-500 font-mono">
+        <div className="text-sm text-muted">
           Showing {categoryReferrals.length} referral programs
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {categoryReferrals.map((referral) => (
-            <ReferralCard key={referral.id} referral={referral} />
-          ))}
-        </div>
+        <ProgramList referrals={categoryReferrals} />
       </div>
 
     </div>

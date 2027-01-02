@@ -40,33 +40,33 @@ export const ApiDocsPage: React.FC = () => {
   };
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 py-12 space-y-10 bg-white">
+    <div className="max-w-4xl mx-auto px-4 sm:px-6 py-12 space-y-10 bg-page">
       
       {/* Header */}
       <div className="space-y-2">
-        <div className="text-xs text-stone-400 font-mono">
+        <div className="text-sm text-muted font-mono">
           refersleet / developer / api
         </div>
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-stone-900 font-heading">
+        <h1 className="text-3xl sm:text-4xl font-extrabold text-ink font-heading">
           Public JSON Data Feeds
         </h1>
-        <p className="text-xs sm:text-sm text-stone-600 leading-relaxed max-w-2xl">
+        <p className="text-sm sm:text-sm text-soft leading-relaxed max-w-2xl">
           Direct, zero-auth raw JSON feeds hosted directly on GitHub and CDN. Ideal for bots, browser extensions, aggregators, and fintech apps.
         </p>
       </div>
 
       {/* Real Live Endpoint Card */}
-      <div className="p-5 bg-stone-50 border border-stone-200 rounded-xl space-y-3 shadow-2xs">
+      <div className="p-5 bg-panel border border-line rounded-xl space-y-3 ">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="space-y-1">
-            <span className="text-xs font-bold text-stone-400 uppercase font-mono tracking-wider">
+            <span className="text-sm font-bold text-muted  font-mono ">
               Live GitHub CDN Endpoint
             </span>
             <div className="flex items-center gap-2">
-              <span className="text-xs font-mono font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded">
+              <span className="text-sm font-mono font-bold text-ok bg-ok-tint px-2 py-0.5 rounded">
                 GET
               </span>
-              <code className="text-xs font-mono text-stone-900 break-all select-all">
+              <code className="text-sm font-mono text-ink break-all select-all">
                 {currentEndpoint.url}
               </code>
             </div>
@@ -77,15 +77,15 @@ export const ApiDocsPage: React.FC = () => {
               href={currentEndpoint.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="notion-btn-white px-3 py-1.5 text-xs font-medium inline-flex items-center gap-1"
+              className="btn btn-secondary px-3 py-1.5 text-sm font-medium inline-flex items-center gap-1"
             >
               <span>Open in Browser</span>
-              <ExternalLink className="w-3 h-3 text-stone-400" />
+              <ExternalLink className="w-3 h-3 text-muted" />
             </a>
 
             <button
               onClick={() => handleCopy(currentEndpoint.url)}
-              className="notion-btn-orange px-3 py-1.5 text-xs font-medium inline-flex items-center gap-1 shadow-xs"
+              className="btn btn-primary px-3 py-1.5 text-sm font-medium inline-flex items-center gap-1 "
             >
               {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
               <span>{copied ? 'Copied' : 'Copy URL'}</span>
@@ -96,10 +96,10 @@ export const ApiDocsPage: React.FC = () => {
 
       {/* Code Examples */}
       <div className="space-y-3">
-        <h3 className="text-sm font-bold text-stone-900">
+        <h3 className="text-sm font-bold text-ink">
           How to Fetch (JavaScript)
         </h3>
-        <pre className="p-4 bg-stone-900 text-stone-100 rounded-xl font-mono text-xs overflow-x-auto leading-relaxed">
+        <pre className="p-4 bg-ink text-muted rounded-xl font-mono text-sm overflow-x-auto leading-relaxed">
 {`// Fetch live verified referrals from Refersleet
 const res = await fetch("${currentEndpoint.url}");
 const data = await res.json();
@@ -109,14 +109,14 @@ console.log(data);`}
 
       {/* Interactive JSON Viewer */}
       <div className="space-y-3">
-        <div className="flex items-center justify-between border-b border-stone-200 pb-2">
-          <div className="flex items-center gap-1.5 text-xs">
+        <div className="flex items-center justify-between border-b border-line pb-2">
+          <div className="flex items-center gap-1.5 text-sm">
             <button
               onClick={() => setActiveTab('referrals')}
               className={`px-3 py-1 rounded-md font-mono transition-colors ${
                 activeTab === 'referrals'
-                  ? 'bg-stone-900 text-white font-semibold'
-                  : 'text-stone-600 hover:bg-stone-100'
+                  ? 'bg-ink text-page font-semibold'
+                  : 'text-soft hover:bg-panel'
               }`}
             >
               referrals.json
@@ -126,8 +126,8 @@ console.log(data);`}
               onClick={() => setActiveTab('categories')}
               className={`px-3 py-1 rounded-md font-mono transition-colors ${
                 activeTab === 'categories'
-                  ? 'bg-stone-900 text-white font-semibold'
-                  : 'text-stone-600 hover:bg-stone-100'
+                  ? 'bg-ink text-page font-semibold'
+                  : 'text-soft hover:bg-panel'
               }`}
             >
               categories.json
@@ -137,8 +137,8 @@ console.log(data);`}
               onClick={() => setActiveTab('stats')}
               className={`px-3 py-1 rounded-md font-mono transition-colors ${
                 activeTab === 'stats'
-                  ? 'bg-stone-900 text-white font-semibold'
-                  : 'text-stone-600 hover:bg-stone-100'
+                  ? 'bg-ink text-page font-semibold'
+                  : 'text-soft hover:bg-panel'
               }`}
             >
               stats.json
@@ -147,14 +147,14 @@ console.log(data);`}
 
           <button
             onClick={() => handleCopy(responseJson)}
-            className="text-xs text-stone-500 hover:text-stone-900 flex items-center gap-1 font-mono"
+            className="text-sm text-muted hover:text-ink flex items-center gap-1 font-mono"
           >
             <Copy className="w-3 h-3" />
             <span>Copy JSON</span>
           </button>
         </div>
 
-        <pre className="p-4 bg-stone-50 border border-stone-200 rounded-xl font-mono text-[11px] text-stone-800 h-96 overflow-y-auto leading-relaxed select-all">
+        <pre className="p-4 bg-panel border border-line rounded-xl font-mono text-xs text-ink h-96 overflow-y-auto leading-relaxed select-all">
           {responseJson}
         </pre>
       </div>

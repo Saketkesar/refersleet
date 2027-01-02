@@ -2,7 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Search, RotateCcw, ShieldCheck } from 'lucide-react';
 import { useData } from '../context/DataContext';
-import { ReferralCard } from '../components/common/ReferralCard';
+import { ProgramList } from '../components/common/ProgramList';
 import { isVerified } from '../utils/verification';
 
 export const ExplorePage: React.FC = () => {
@@ -11,7 +11,7 @@ export const ExplorePage: React.FC = () => {
 
   const queryParam = searchParams.get('q') || '';
   const categoryParam = searchParams.get('category') || '';
-  const sortParam = searchParams.get('sort') || 'confidence';
+  const sortParam = searchParams.get('sort') || 'checked';
   const tagParam = searchParams.get('tag') || '';
   const verifiedOnlyParam = searchParams.get('verified_only') === 'true';
 
@@ -41,7 +41,7 @@ export const ExplorePage: React.FC = () => {
 
       if (selectedCategory && !r.category.includes(selectedCategory)) return false;
       if (selectedTag && !r.tags.includes(selectedTag)) return false;
-      if (verifiedOnly && (!isVerified(r) || (r.verification?.confidence ?? 0) < 85)) return false;
+      if (verifiedOnly && (!isVerified(r))) return false;
 
       return true;
     }).sort((a, b) => {
@@ -51,48 +51,45 @@ export const ExplorePage: React.FC = () => {
       if (selectedSort === 'name') {
         return a.name.localeCompare(b.name);
       }
-      // default: confidence
-      return (b.verification?.confidence || 0) - (a.verification?.confidence || 0);
+      // default: most recently checked
+      return b.last_verified.localeCompare(a.last_verified);
     });
   }, [referrals, searchQuery, selectedCategory, selectedTag, verifiedOnly, selectedSort]);
 
   const handleReset = () => {
     setSearchQuery('');
     setSelectedCategory('');
-    setSelectedSort('confidence');
+    setSelectedSort('checked');
     setSelectedTag('');
     setVerifiedOnly(false);
     setSearchParams({});
   };
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10 space-y-8">
+    <div className="max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-8">
       
       {/* Header */}
       <div>
-        <div className="text-xs text-stone-400 font-mono mb-1">
-          refersleet / directory
-        </div>
-        <h1 className="text-2xl sm:text-4xl font-bold text-stone-900 font-heading">
-          Explore Referral Programs
+        <h1 className="text-2xl sm:text-4xl font-bold text-ink font-heading">
+          All referral programs
         </h1>
-        <p className="text-xs sm:text-sm text-stone-500 mt-1">
-          Browse referral rewards, gift cards, and coupons in India.
+        <p className="text-sm sm:text-sm text-muted mt-1">
+          Search by name, reward or code, and filter by category.
         </p>
       </div>
 
-      {/* Notion-style Filter Properties Bar */}
-      <div className="p-3 bg-white border border-stone-200 rounded-lg space-y-3 shadow-2xs">
+      {/* Filter Properties Bar */}
+      <div className="p-3 bg-page border border-line rounded-lg space-y-3 ">
         <div className="grid grid-cols-1 sm:grid-cols-12 gap-2">
           
           <div className="sm:col-span-6 relative">
-            <Search className="w-3.5 h-3.5 text-stone-400 absolute left-3 top-1/2 -translate-y-1/2" />
+            <Search className="w-3.5 h-3.5 text-muted absolute left-3 top-1/2 -translate-y-1/2" />
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Filter by name, reward, tag..."
-              className="w-full pl-8 pr-3 py-1.5 bg-stone-50 border border-stone-200 rounded-md text-xs text-stone-900 placeholder-stone-400 focus:outline-none focus:border-orange-500"
+              className="w-full pl-8 pr-3 py-1.5 bg-panel border border-line rounded-md text-sm text-ink placeholder-muted focus:outline-none focus:border-brand"
             />
           </div>
 
@@ -100,7 +97,7 @@ export const ExplorePage: React.FC = () => {
             <select
               value={selectedCategory}
               onChange={(e) => setSelectedCategory(e.target.value)}
-              className="w-full px-2.5 py-1.5 bg-stone-50 border border-stone-200 rounded-md text-xs text-stone-700 focus:outline-none focus:border-orange-500"
+              className="w-full px-2.5 py-1.5 bg-panel border border-line rounded-md text-sm text-soft focus:outline-none focus:border-brand"
             >
               <option value="">All Categories</option>
               {categories.map((c) => (
@@ -113,7 +110,7 @@ export const ExplorePage: React.FC = () => {
             <select
               value={selectedSort}
               onChange={(e) => setSelectedSort(e.target.value)}
-              className="w-full px-2.5 py-1.5 bg-stone-50 border border-stone-200 rounded-md text-xs text-stone-700 focus:outline-none focus:border-orange-500"
+              className="w-full px-2.5 py-1.5 bg-panel border border-line rounded-md text-sm text-soft focus:outline-none focus:border-brand"
             >
               <option value="confidence">Highest Confidence</option>
               <option value="newest">Recently Added</option>
@@ -124,17 +121,17 @@ export const ExplorePage: React.FC = () => {
         </div>
 
         {/* Tag chips */}
-        <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-stone-100 text-xs">
+        <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-line text-sm">
           <div className="flex flex-wrap items-center gap-1.5">
-            <span className="text-stone-400 font-mono text-[11px]">Tags:</span>
+            <span className="text-muted text-xs">Tags:</span>
             {allTags.slice(0, 7).map((tag) => (
               <button
                 key={tag}
                 onClick={() => setSelectedTag(selectedTag === tag ? '' : tag)}
-                className={`px-2 py-0.5 rounded text-[11px] font-medium transition-colors ${
+                className={`px-2 py-0.5 rounded text-xs font-medium transition-colors ${
                   selectedTag === tag
-                    ? 'bg-orange-600 text-white'
-                    : 'bg-stone-100 text-stone-600 hover:bg-stone-200'
+                    ? 'bg-brand text-white'
+                    : 'bg-panel text-soft hover:bg-line'
                 }`}
               >
                 #{tag}
@@ -145,7 +142,7 @@ export const ExplorePage: React.FC = () => {
           {(searchQuery || selectedCategory || selectedTag || verifiedOnly) && (
             <button
               onClick={handleReset}
-              className="text-stone-500 hover:text-stone-800 text-xs font-medium flex items-center gap-1"
+              className="text-muted hover:text-ink text-sm font-medium flex items-center gap-1"
             >
               <RotateCcw className="w-3 h-3" />
               <span>Reset</span>
@@ -155,16 +152,12 @@ export const ExplorePage: React.FC = () => {
       </div>
 
       {/* Results Count */}
-      <div className="text-xs text-stone-500 font-mono">
+      <div className="text-sm text-muted">
         Showing {filteredReferrals.length} referral programs
       </div>
 
       {/* Cards Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        {filteredReferrals.map((referral) => (
-          <ReferralCard key={referral.id} referral={referral} />
-        ))}
-      </div>
+      <ProgramList referrals={filteredReferrals} />
 
     </div>
   );

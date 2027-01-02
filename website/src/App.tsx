@@ -1,8 +1,10 @@
 import React, { useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route, useNavigate } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, useNavigate, useLocation, Link } from 'react-router-dom';
 import { DataProvider } from './context/DataContext';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
+
+import { metaFor, urlFor } from './lib/seo';
 
 // Pages
 import { HomePage } from './pages/HomePage';
@@ -33,12 +35,35 @@ const HashRedirect: React.FC = () => {
   return null;
 };
 
-export const App: React.FC = () => {
+const PageHead: React.FC = () => {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    const meta = metaFor(pathname);
+    document.title = meta.title;
+    const set = (selector: string, attr: string, value: string) => document.querySelector(selector)?.setAttribute(attr, value);
+    set('meta[name="description"]', 'content', meta.description);
+    set('meta[name="robots"]', 'content', meta.index ? 'index, follow, max-image-preview:large' : 'noindex, follow');
+    set('link[rel="canonical"]', 'href', urlFor(meta.path));
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+};
+
+const NotFound: React.FC = () => (
+  <div className="max-w-xl mx-auto px-4 py-24">
+    <h1 className="text-3xl font-bold">Page not found</h1>
+    <p className="mt-2 text-soft">The address may be old or mistyped. <Link to="/explore/" className="text-brand underline">See all programs</Link>.</p>
+  </div>
+);
+
+export const AppShell: React.FC = () => {
   return (
     <DataProvider>
-      <Router basename="/refersleet">
         <HashRedirect />
-        <div className="flex flex-col min-h-screen bg-[#FFFFFF] text-[#191716] dark:bg-stone-950 dark:text-stone-100 font-sans selection:bg-orange-100 selection:text-orange-900 transition-colors">
+        <PageHead />
+        <div className="flex flex-col min-h-screen bg-page text-ink font-sans selection:bg-brand-tint selection:text-ink ">
           <Navbar />
           <main className="flex-1">
             <Routes>
@@ -60,13 +85,18 @@ export const App: React.FC = () => {
               <Route path="/about" element={<AboutPage />} />
               <Route path="/disclosure" element={<DisclosurePage />} />
               <Route path="/faq" element={<FAQPage />} />
-              <Route path="*" element={<HomePage />} />
+              <Route path="*" element={<NotFound />} />
             </Routes>
           </main>
           <Footer />
         </div>
-      </Router>
     </DataProvider>
   );
 };
+
+export const App: React.FC = () => (
+  <Router basename="/refersleet">
+    <AppShell />
+  </Router>
+);
 export default App;

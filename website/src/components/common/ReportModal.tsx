@@ -51,39 +51,39 @@ A community member reported an issue with a referral listing:
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-stone-900/30 backdrop-blur-xs animate-in fade-in duration-100">
-      <div className="w-full max-w-md bg-white border border-stone-200 rounded-xl shadow-xl p-6 relative">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/40 backdrop-blur-xs animate-in fade-in duration-100">
+      <div className="w-full max-w-md bg-page border border-line rounded-xl shadow-xl p-6 relative">
         
         <button
           onClick={onClose}
-          className="absolute top-4 right-4 p-1 text-stone-400 hover:text-stone-700 rounded hover:bg-stone-100"
+          className="absolute top-4 right-4 p-1 text-muted hover:text-soft rounded hover:bg-panel"
         >
           <X className="w-4 h-4" />
         </button>
 
         {submitted ? (
           <div className="py-6 text-center space-y-2">
-            <div className="w-10 h-10 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto">
+            <div className="w-10 h-10 rounded-full bg-ok-tint text-ok flex items-center justify-center mx-auto">
               <Check className="w-5 h-5" />
             </div>
-            <h4 className="text-sm font-semibold text-stone-900">Report Sent to Maintainer</h4>
-            <p className="text-xs text-stone-500">
+            <h4 className="text-sm font-semibold text-ink">Report Sent to Maintainer</h4>
+            <p className="text-sm text-muted">
               Thank you for keeping Refersleet accurate.
             </p>
           </div>
         ) : (
           <form onSubmit={handleSubmit} className="space-y-4">
             <div>
-              <h3 className="text-base font-bold text-stone-900">
+              <h3 className="text-base font-bold text-ink">
                 Report {referral.name}
               </h3>
-              <p className="text-xs text-stone-500 mt-0.5">
+              <p className="text-sm text-muted mt-0.5">
                 Let maintainers know if the promo expired or rewards changed.
               </p>
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-stone-700 mb-1">
+              <label className="block text-sm font-semibold text-soft mb-1">
                 Your Name / GitHub (optional)
               </label>
               <input
@@ -91,18 +91,18 @@ A community member reported an issue with a referral listing:
                 value={reporterName}
                 onChange={(e) => setReporterName(e.target.value)}
                 placeholder="e.g. John Doe / @johndoe"
-                className="w-full px-3 py-1.5 bg-stone-50 border border-stone-200 rounded-md text-xs text-stone-800 focus:outline-none focus:border-orange-500"
+                className="w-full px-3 py-1.5 bg-panel border border-line rounded-md text-sm text-ink focus:outline-none focus:border-brand"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-stone-700 mb-1">
+              <label className="block text-sm font-semibold text-soft mb-1">
                 Reason
               </label>
               <select
                 value={reason}
                 onChange={(e) => setReason(e.target.value as IssueReport['reason'])}
-                className="w-full px-3 py-1.5 bg-stone-50 border border-stone-200 rounded-md text-xs text-stone-800 focus:outline-none focus:border-orange-500"
+                className="w-full px-3 py-1.5 bg-panel border border-line rounded-md text-sm text-ink focus:outline-none focus:border-brand"
               >
                 <option value="not_working">Offer / Promo code is no longer working</option>
                 <option value="reward_changed">Reward amount changed</option>
@@ -113,7 +113,7 @@ A community member reported an issue with a referral listing:
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-stone-700 mb-1">
+              <label className="block text-sm font-semibold text-soft mb-1">
                 Details *
               </label>
               <textarea
@@ -122,7 +122,7 @@ A community member reported an issue with a referral listing:
                 required
                 rows={3}
                 placeholder="What happened when you tested this deal?"
-                className="w-full px-3 py-1.5 bg-stone-50 border border-stone-200 rounded-md text-xs text-stone-800 placeholder-stone-400 focus:outline-none focus:border-orange-500"
+                className="w-full px-3 py-1.5 bg-panel border border-line rounded-md text-sm text-ink placeholder-muted focus:outline-none focus:border-brand"
               />
             </div>
 
@@ -130,13 +130,13 @@ A community member reported an issue with a referral listing:
               <button
                 type="button"
                 onClick={onClose}
-                className="px-3 py-1.5 rounded-md text-xs text-stone-600 hover:bg-stone-100"
+                className="px-3 py-1.5 rounded-md text-sm text-soft hover:bg-panel"
               >
                 Cancel
               </button>
               <button
                 type="submit"
-                className="notion-btn-orange px-3.5 py-1.5 text-xs font-semibold inline-flex items-center gap-1"
+                className="btn btn-primary px-3.5 py-1.5 text-sm font-semibold inline-flex items-center gap-1"
               >
                 <Mail className="w-3.5 h-3.5" />
                 <span>Send Report</span>

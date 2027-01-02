@@ -14,20 +14,20 @@ export const ConfidenceMeter: React.FC<ConfidenceMeterProps> = ({
 }) => {
   if (size === 'sm') {
     return (
-      <div className="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-medium bg-emerald-50 text-emerald-800 border border-emerald-200">
-        <ShieldCheck className="w-3 h-3 text-emerald-600" />
+      <div className="inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-medium bg-ok-tint text-ok border border-ok">
+        <ShieldCheck className="w-3 h-3 text-ok" />
         <span>Verified</span>
       </div>
     );
   }
 
   return (
-    <div className="flex items-center justify-between p-3 bg-stone-50 rounded-lg border border-stone-200 text-xs">
-      <div className="flex items-center gap-1.5 text-stone-800 font-medium">
-        <ShieldCheck className="w-4 h-4 text-emerald-600" />
+    <div className="flex items-center justify-between p-3 bg-panel rounded-lg border border-line text-sm">
+      <div className="flex items-center gap-1.5 text-ink font-medium">
+        <ShieldCheck className="w-4 h-4 text-ok" />
         <span>Verified by Community</span>
       </div>
-      <span className="text-[11px] text-emerald-800 font-medium bg-emerald-100/60 px-2 py-0.5 rounded">
+      <span className="text-xs text-ok font-medium bg-ok-tint px-2 py-0.5 rounded">
         Active & Verified
       </span>
     </div>

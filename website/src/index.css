@@ -1,150 +1,69 @@
+@import "@fontsource-variable/bricolage-grotesque";
+@import "@fontsource-variable/schibsted-grotesk";
+@import "@fontsource/jetbrains-mono/600.css";
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+@theme {
+  --font-sans: 'Schibsted Grotesk Variable', system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Schibsted Grotesk Variable', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* One set of semantic colours; dark mode swaps the values, not the classes. */
+  --color-page: #ffffff;
+  --color-panel: #f6f5f2;
+  --color-line: #e4e1da;
+  --color-ink: #171410;
+  --color-soft: #4d483f;
+  --color-muted: #6d675c;
+  --color-brand: #c2410c;
+  --color-brand-strong: #9a3412;
+  --color-brand-tint: #fff1e8;
+  --color-ok: #17663f;
+  --color-ok-tint: #e7f4ec;
+  --color-bad: #b42318;
+  --color-bad-tint: #fdecea;
+}
+
+.dark {
+  --color-page: #16130f;
+  --color-panel: #201c17;
+  --color-line: #3a342b;
+  --color-ink: #f5f1ea;
+  --color-soft: #d3ccc0;
+  --color-muted: #a69e90;
+  --color-brand: #fb8a4c;
+  --color-brand-strong: #ffab7d;
+  --color-brand-tint: #37200f;
+  --color-ok: #74d3a0;
+  --color-ok-tint: #12301f;
+  --color-bad: #ff9a90;
+  --color-bad-tint: #3a1714;
+  color-scheme: dark;
+}
+
 @layer base {
-  :root {
-    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  }
-
-  html, body {
-    background-color: #FFFFFF;
-    color: #18181B;
-    font-family: var(--font-sans);
-    letter-spacing: -0.015em;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-  }
-
-  html.dark, html.dark body {
-    background-color: #0C0A09;
-    color: #F5F5F4;
-  }
-
-  h1, h2, h3, h4, h5, h6 {
-    color: #09090B;
-    font-weight: 700;
-    letter-spacing: -0.03em;
-  }
-
-  html.dark h1,
-  html.dark h2,
-  html.dark h3,
-  html.dark h4,
-  html.dark h5,
-  html.dark h6 {
-    color: #FAFAF9;
-  }
+  body { background: var(--color-page); color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.02em; text-wrap: balance; }
+  :focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 }
 
-/* Notion-style Clean Card */
-.notion-card {
-  background-color: #FFFFFF;
-  border: 1px solid #E4E4E7;
-  border-radius: 12px;
-  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.02);
-  transition: all 0.2s ease;
-}
+@layer components {
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .375rem; min-height: 2.5rem; padding: .5rem 1rem; border-radius: 6px; font-weight: 600; font-size: .875rem; cursor: pointer; border: 1px solid transparent; }
+  .btn-primary { background: var(--color-ink); color: var(--color-page); }
+  .btn-primary:hover { background: var(--color-brand); }
+  .btn-secondary { border-color: var(--color-line); color: var(--color-ink); background: var(--color-page); }
+  .btn-secondary:hover { border-color: var(--color-ink); }
+  .tag { display: inline-block; font-size: .75rem; font-weight: 600; padding: .125rem .5rem; border-radius: 4px; background: var(--color-panel); color: var(--color-soft); }
+  .field { background: var(--color-page); border: 1px solid var(--color-line); border-radius: 6px; color: var(--color-ink); }
 
-.notion-card:hover {
-  border-color: #F97316;
-  box-shadow: 0 8px 20px -4px rgba(249, 115, 22, 0.08);
-  transform: translateY(-2px);
-}
-
-/* Notion Callout Box */
-.notion-callout {
-  background-color: #FFF7ED;
-  border-left: 3px solid #EA580C;
-  border-radius: 0 10px 10px 0;
-  padding: 16px 20px;
-}
-
-/* Notion Tag Pill */
-.notion-pill {
-  background-color: #F4F4F5;
-  color: #52525B;
-  border-radius: 6px;
-  padding: 3px 8px;
-  font-size: 11px;
-  font-weight: 600;
-}
-
-.notion-pill-orange {
-  background-color: #FFF7ED;
-  color: #C2410C;
-  border: 1px solid #FFEDD5;
-  border-radius: 6px;
-  padding: 3px 8px;
-  font-size: 11px;
-  font-weight: 600;
-}
-
-/* Notion Orange Button */
-.notion-btn-orange {
-  background-color: #EA580C;
-  color: #FFFFFF;
-  font-weight: 600;
-  border-radius: 8px;
-  transition: all 0.15s ease;
-}
-
-.notion-btn-orange:hover {
-  background-color: #C2410C;
-}
-
-/* Notion White Button */
-.notion-btn-white {
-  background-color: #FFFFFF;
-  color: #3F3F46;
-  border: 1px solid #E4E4E7;
-  border-radius: 8px;
-  font-weight: 600;
-  transition: all 0.15s ease;
-}
-
-.notion-btn-white:hover {
-  background-color: #F4F4F5;
-  border-color: #D4D4D8;
-  color: #09090B;
-}
-
-/* Notion Table Styles */
-.notion-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 13px;
-}
-
-.notion-table th {
-  background-color: #FAFAFA;
-  color: #71717A;
-  font-weight: 600;
-  text-align: left;
-  padding: 10px 14px;
-  border-bottom: 1px solid #E4E4E7;
-  border-right: 1px solid #E4E4E7;
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.notion-table th:last-child {
-  border-right: none;
-}
-
-.notion-table td {
-  padding: 12px 14px;
-  border-bottom: 1px solid #F4F4F5;
-  border-right: 1px solid #F4F4F5;
-  color: #18181B;
-}
-
-.notion-table td:last-child {
-  border-right: none;
-}
-
-.notion-table tr:hover td {
-  background-color: #FAFAFA;
+  /* The one bold element: a code drawn as a tear-off coupon stub. */
+  .coupon { position: relative; display: inline-flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 2.5rem; padding: .375rem .875rem; border: 1.5px dashed var(--color-brand); background: var(--color-brand-tint); color: var(--color-ink); font-family: var(--font-mono); font-weight: 600; font-size: .875rem; cursor: pointer; }
+  .coupon::before, .coupon::after { content: ''; position: absolute; top: 50%; width: 12px; height: 12px; margin-top: -6px; border-radius: 50%; background: var(--color-page); border: 1.5px dashed var(--color-brand); }
+  .coupon::before { left: -7px; clip-path: inset(0 0 0 50%); }
+  .coupon::after { right: -7px; clip-path: inset(0 50% 0 0); }
+  .coupon:hover { border-style: solid; }
+  .coupon small { font-family: var(--font-sans); color: var(--color-brand); font-size: .75rem; }
 }
