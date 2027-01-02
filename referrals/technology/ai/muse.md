@@ -82,6 +82,9 @@ alternative_codes:
   - code: 5G55Z3
     submitted_by: 100sinida-droid
     note: Community contributor code (1 billion free tokens for both sides)
+  - code: ZF8KFX
+    submitted_by: bponghogan
+    note: Community contributor code (1 billion free tokens for both sides, 20 uses remaining)
 status: active
 category:
   - technology
