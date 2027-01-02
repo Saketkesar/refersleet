@@ -26,7 +26,7 @@ requirements:
   - Install the Rooter app using the referral link https://rooter.app.link/0JMA1JuSS5b
   - Sign in with your mobile number to complete verification
   - Claim ₹100 worth of bonus coins to redeem for Google Play balance, diamonds, or cash
-terms_url: https://www.rooter.gg/terms-of-use
+terms_url: https://pages.rooter.gg/terms-of-service
 submitted_by:
   username: saketkesar
   display_name: Saket Kesar

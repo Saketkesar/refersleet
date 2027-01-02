@@ -26,7 +26,7 @@ requirements:
   - Download FamApp from the referral link
   - Complete account registration and famX Wallet setup
   - Make a qualifying payment using famX Wallet to receive ₹20 FamCash instantly
-terms_url: https://www.famapp.in/terms
+terms_url: https://triotech.co.in/terms
 submitted_by:
   username: saketkesar
   display_name: Saket Kesar

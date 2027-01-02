@@ -29,7 +29,7 @@ requirements:
   - Download AttaPoll using referral invite link https://attapoll.app/join/fzckw
   - Enter referral code fzckw if prompted
   - Complete introductory profile surveys to begin earning instant cash
-terms_url: https://attapoll.com/terms-of-service
+terms_url: https://attapoll.com/terms-and-conditions/
 submitted_by:
   username: saketkesar
   display_name: Saket Kesar

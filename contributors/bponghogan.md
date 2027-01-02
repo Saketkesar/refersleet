@@ -8,7 +8,7 @@ joined_at: 2026-12-31
 links:
   github: https://github.com/bponghogan
 reputation: 0
-rank: 0
+rank: 21
 badges:
   - first-contribution
   - community-contributor

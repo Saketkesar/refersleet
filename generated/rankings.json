@@ -1,22 +1,7 @@
 {
-  "calculated_at": "2027-01-02T04:34:29.833Z",
+  "calculated_at": "2027-01-02T04:38:05.087Z",
   "total_referrals": 15,
   "trending": [
-    {
-      "id": "chatwait",
-      "slug": "chatwait",
-      "name": "Chatwait",
-      "category": [
-        "technology"
-      ],
-      "reward": {
-        "referrer": "50% ad revenue share & referral cash bonuses",
-        "referred_user": "Get paid 50% ad revenue while AI thinks (ChatGPT, Claude & Gemini)",
-        "type": "dual_sided",
-        "description": "Earn real cash while waiting for ChatGPT, Claude, and Gemini to generate responses. Chatwait is an open-source browser extension that displays a single dismissible sponsored line and pays you 50% of the ad revenue in USD straight to your bank via Whop."
-      },
-      "confidence": 100
-    },
     {
       "id": "kuro",
       "slug": "kuro",
@@ -29,96 +14,6 @@
         "referred_user": "₹100/hour for accepted recordings + ₹100 welcome bonus",
         "type": "dual_sided",
         "description": "Record your screen while you study or work. Kuro pays you ₹100/hour for accepted recordings to help train frontier AI models on real computer workflows. Referrers receive ₹100 once their invitee completes their first hour of real paid work. Payouts via Amazon Pay, Flipkart, and Uber gift cards starting at ₹300."
-      },
-      "confidence": 100
-    },
-    {
-      "id": "famapp",
-      "slug": "famapp",
-      "name": "FamApp by FamPay",
-      "category": [
-        "finance"
-      ],
-      "reward": {
-        "referrer": "₹20 FamCash per friend",
-        "referred_user": "₹20 Instant FamCash",
-        "type": "dual_sided",
-        "description": "Get ₹20 instant FamCash on FamApp when you make your first payment using famX Wallet."
-      },
-      "confidence": 100
-    },
-    {
-      "id": "buyhatke",
-      "slug": "buyhatke",
-      "name": "Buyhatke",
-      "category": [
-        "shopping"
-      ],
-      "reward": {
-        "referrer": "Instant points per order + Brand commissions",
-        "referred_user": "Discounts on hundreds of brand gift cards + Auto coupons",
-        "type": "sale_reward_cps",
-        "description": "Earn instant rewards points in your wallet and brand commissions for every gift card order your friends place from hundreds of top brands."
-      },
-      "confidence": 100
-    },
-    {
-      "id": "honey",
-      "slug": "honey",
-      "name": "Honey by PayPal",
-      "category": [
-        "shopping"
-      ],
-      "reward": {
-        "referrer": "500 Honey Gold",
-        "referred_user": "500 Gold on 1st purchase + Redeem ₹500 / $5 Gift Card at 1,000 Gold",
-        "type": "dual_sided",
-        "description": "Get 500 Gold when you sign up using your link and make your first qualifying purchase. Redeem for a ₹500 gift card once you collect 1,000 Gold."
-      },
-      "confidence": 100
-    },
-    {
-      "id": "zulti",
-      "slug": "zulti",
-      "name": "Zulti",
-      "category": [
-        "other"
-      ],
-      "reward": {
-        "referrer": "$1.00 per referral + Free Play (up to $10), 500 gems, 50 XP & 20% draw prize match",
-        "referred_user": "30 XP, 200 gems + Free Play",
-        "type": "dual_sided",
-        "description": "Play 100% free games, spin the prize wheel, and win real USD cash. Referrers earn $1.00 immediately per confirmed referral (up to $7 per withdrawal), a free play worth up to $10, 500 gems and 50 XP after a 2-day spin streak, plus 20% lifetime draw prize matching. New players get 30 XP, 200 gems, and a free play."
-      },
-      "confidence": 100
-    },
-    {
-      "id": "rooter",
-      "slug": "rooter",
-      "name": "Rooter",
-      "category": [
-        "other"
-      ],
-      "reward": {
-        "referrer": "Up to ₹100 / Diamonds per verified friend",
-        "referred_user": "₹100 Bonus Coins & Gaming Rewards",
-        "type": "lead_reward_cpl",
-        "description": "India's leading gaming community and live stream platform. Install Rooter and get up to ₹100 worth of bonus coins and gaming gift cards."
-      },
-      "confidence": 100
-    },
-    {
-      "id": "agent-router",
-      "slug": "agent-router",
-      "name": "Agent Router",
-      "category": [
-        "technology"
-      ],
-      "reward": {
-        "referrer": "$150.00 AI Credits",
-        "referred_user": "$50.00 AI Compute Credits",
-        "type": "dual_sided",
-        "description": "For each friend you invite to register, you get a $150.00 reward and your friend gets a $50.00 reward in AI compute credits (not real money). Transfer the reward amount to your account balance through the transfer function."
       },
       "confidence": 100
     },
@@ -138,32 +33,32 @@
       "confidence": 100
     },
     {
-      "id": "yap-cash",
-      "slug": "yap-cash",
-      "name": "Yap Cash",
+      "id": "chatwait",
+      "slug": "chatwait",
+      "name": "Chatwait",
       "category": [
         "technology"
       ],
       "reward": {
-        "referrer": "$5 gift card per 5 active users",
-        "referred_user": "+200 XP free bonus",
-        "type": "gift_card",
-        "description": "Earn free gift cards just by using ChatGPT & Claude. Join with invite link or code YC-GETSAKET to get +200 XP free instantly when installing the browser extension. Referrers receive a $5 gift card per 5 users who use the extension for 7 days."
+        "referrer": "50% ad revenue share & referral cash bonuses",
+        "referred_user": "Get paid 50% ad revenue while AI thinks (ChatGPT, Claude & Gemini)",
+        "type": "dual_sided",
+        "description": "Earn real cash while waiting for ChatGPT, Claude, and Gemini to generate responses. Chatwait is an open-source browser extension that displays a single dismissible sponsored line and pays you 50% of the ad revenue in USD straight to your bank via Whop."
       },
       "confidence": 100
     },
     {
-      "id": "pollpe",
-      "slug": "pollpe",
-      "name": "PollPe",
+      "id": "zulti",
+      "slug": "zulti",
+      "name": "Zulti",
       "category": [
-        "lifestyle"
+        "other"
       ],
       "reward": {
-        "referrer": "100 PollPe Coins (₹10) + Referral bonuses",
-        "referred_user": "₹10 Free Instant Signup Bonus (Code: STABLERSLEET)",
+        "referrer": "$1.00 per referral + Free Play (up to $10), 500 gems, 50 XP & 20% draw prize match",
+        "referred_user": "30 XP, 200 gems + Free Play",
         "type": "dual_sided",
-        "description": "Answer quick polls and opinion surveys to earn real cash payouts via UPI, Amazon, and Flipkart gift cards. Sign up with code STABLERSLEET for ₹10 free instantly."
+        "description": "Play 100% free games, spin the prize wheel, and win real USD cash. Referrers earn $1.00 immediately per confirmed referral (up to $7 per withdrawal), a free play worth up to $10, 500 gems and 50 XP after a 2-day spin streak, plus 20% lifetime draw prize matching. New players get 30 XP, 200 gems, and a free play."
       },
       "confidence": 100
     },
@@ -183,6 +78,51 @@
       "confidence": 100
     },
     {
+      "id": "buyhatke",
+      "slug": "buyhatke",
+      "name": "Buyhatke",
+      "category": [
+        "shopping"
+      ],
+      "reward": {
+        "referrer": "Instant points per order + Brand commissions",
+        "referred_user": "Discounts on hundreds of brand gift cards + Auto coupons",
+        "type": "sale_reward_cps",
+        "description": "Earn instant rewards points in your wallet and brand commissions for every gift card order your friends place from hundreds of top brands."
+      },
+      "confidence": 100
+    },
+    {
+      "id": "agent-router",
+      "slug": "agent-router",
+      "name": "Agent Router",
+      "category": [
+        "technology"
+      ],
+      "reward": {
+        "referrer": "$150.00 AI Credits",
+        "referred_user": "$50.00 AI Compute Credits",
+        "type": "dual_sided",
+        "description": "For each friend you invite to register, you get a $150.00 reward and your friend gets a $50.00 reward in AI compute credits (not real money). Transfer the reward amount to your account balance through the transfer function."
+      },
+      "confidence": 100
+    },
+    {
+      "id": "rooter",
+      "slug": "rooter",
+      "name": "Rooter",
+      "category": [
+        "other"
+      ],
+      "reward": {
+        "referrer": "Up to ₹100 / Diamonds per verified friend",
+        "referred_user": "₹100 Bonus Coins & Gaming Rewards",
+        "type": "lead_reward_cpl",
+        "description": "India's leading gaming community and live stream platform. Install Rooter and get up to ₹100 worth of bonus coins and gaming gift cards."
+      },
+      "confidence": 100
+    },
+    {
       "id": "attapoll",
       "slug": "attapoll",
       "name": "AttaPoll",
@@ -198,19 +138,64 @@
       "confidence": 100
     },
     {
-      "id": "pepehost",
-      "slug": "pepehost",
-      "name": "PepeHost",
+      "id": "yap-cash",
+      "slug": "yap-cash",
+      "name": "Yap Cash",
       "category": [
-        "other"
+        "technology"
       ],
       "reward": {
-        "referrer": "None, this is a public promo code",
-        "referred_user": "+10% extra balance on every top-up",
-        "type": "discount",
-        "description": "Enter the public code PEPEHOST10 when topping up your PepeHost balance and get 10% extra balance on every top-up. No expiry and no usage limit."
+        "referrer": "$5 gift card per 5 active users",
+        "referred_user": "+200 XP free bonus",
+        "type": "gift_card",
+        "description": "Earn free gift cards just by using ChatGPT & Claude. Join with invite link or code YC-GETSAKET to get +200 XP free instantly when installing the browser extension. Referrers receive a $5 gift card per 5 users who use the extension for 7 days."
       },
-      "confidence": 75
+      "confidence": 100
+    },
+    {
+      "id": "honey",
+      "slug": "honey",
+      "name": "Honey by PayPal",
+      "category": [
+        "shopping"
+      ],
+      "reward": {
+        "referrer": "500 Honey Gold",
+        "referred_user": "500 Gold on 1st purchase + Redeem ₹500 / $5 Gift Card at 1,000 Gold",
+        "type": "dual_sided",
+        "description": "Get 500 Gold when you sign up using your link and make your first qualifying purchase. Redeem for a ₹500 gift card once you collect 1,000 Gold."
+      },
+      "confidence": 100
+    },
+    {
+      "id": "famapp",
+      "slug": "famapp",
+      "name": "FamApp by FamPay",
+      "category": [
+        "finance"
+      ],
+      "reward": {
+        "referrer": "₹20 FamCash per friend",
+        "referred_user": "₹20 Instant FamCash",
+        "type": "dual_sided",
+        "description": "Get ₹20 instant FamCash on FamApp when you make your first payment using famX Wallet."
+      },
+      "confidence": 100
+    },
+    {
+      "id": "pollpe",
+      "slug": "pollpe",
+      "name": "PollPe",
+      "category": [
+        "lifestyle"
+      ],
+      "reward": {
+        "referrer": "100 PollPe Coins (₹10) + Referral bonuses",
+        "referred_user": "₹10 Free Instant Signup Bonus (Code: STABLERSLEET)",
+        "type": "dual_sided",
+        "description": "Answer quick polls and opinion surveys to earn real cash payouts via UPI, Amazon, and Flipkart gift cards. Sign up with code STABLERSLEET for ₹10 free instantly."
+      },
+      "confidence": 100
     },
     {
       "id": "bitpont",
@@ -226,13 +211,28 @@
         "description": "A referrer earns 20% of eligible fees Bitpont receives after a wallet accepts an invitation. For example, a qualifying fee of 1 USDC earns the referrer 0.20 USDC. Trading and network costs can still apply."
       },
       "confidence": 75
+    },
+    {
+      "id": "pepehost",
+      "slug": "pepehost",
+      "name": "PepeHost",
+      "category": [
+        "other"
+      ],
+      "reward": {
+        "referrer": "None, this is a public promo code",
+        "referred_user": "+10% extra balance on every top-up",
+        "type": "discount",
+        "description": "Enter the public code PEPEHOST10 when topping up your PepeHost balance and get 10% extra balance on every top-up. No expiry and no usage limit."
+      },
+      "confidence": 75
     }
   ],
   "most_trusted": [
     {
-      "id": "chatwait",
-      "slug": "chatwait",
-      "name": "Chatwait",
+      "id": "muse",
+      "slug": "muse",
+      "name": "Muse",
       "category": [
         "technology"
       ],
@@ -250,9 +250,9 @@
       "votes": 6
     },
     {
-      "id": "muse",
-      "slug": "muse",
-      "name": "Muse",
+      "id": "chatwait",
+      "slug": "chatwait",
+      "name": "Chatwait",
       "category": [
         "technology"
       ],
@@ -290,9 +290,9 @@
       "votes": 0
     },
     {
-      "id": "buyhatke",
-      "slug": "buyhatke",
-      "name": "Buyhatke",
+      "id": "honey",
+      "slug": "honey",
+      "name": "Honey by PayPal",
       "category": [
         "shopping"
       ],
@@ -300,9 +300,9 @@
       "votes": 0
     },
     {
-      "id": "honey",
-      "slug": "honey",
-      "name": "Honey by PayPal",
+      "id": "buyhatke",
+      "slug": "buyhatke",
+      "name": "Buyhatke",
       "category": [
         "shopping"
       ],
@@ -330,9 +330,9 @@
       "votes": 0
     },
     {
-      "id": "attapoll",
-      "slug": "attapoll",
-      "name": "AttaPoll",
+      "id": "pollpe",
+      "slug": "pollpe",
+      "name": "PollPe",
       "category": [
         "lifestyle"
       ],
@@ -340,9 +340,9 @@
       "votes": 0
     },
     {
-      "id": "pollpe",
-      "slug": "pollpe",
-      "name": "PollPe",
+      "id": "attapoll",
+      "slug": "attapoll",
+      "name": "AttaPoll",
       "category": [
         "lifestyle"
       ],
@@ -412,15 +412,15 @@
       "submitted_at": "2026-10-14"
     },
     {
-      "id": "muse",
-      "slug": "muse",
-      "name": "Muse",
-      "submitted_at": "2026-09-30"
-    },
-    {
       "id": "yap-cash",
       "slug": "yap-cash",
       "name": "Yap Cash",
+      "submitted_at": "2026-09-30"
+    },
+    {
+      "id": "muse",
+      "slug": "muse",
+      "name": "Muse",
       "submitted_at": "2026-09-30"
     },
     {
@@ -436,15 +436,15 @@
       "submitted_at": "2026-08-25"
     },
     {
-      "id": "attapoll",
-      "slug": "attapoll",
-      "name": "AttaPoll",
-      "submitted_at": "2026-08-25"
-    },
-    {
       "id": "pollpe",
       "slug": "pollpe",
       "name": "PollPe",
+      "submitted_at": "2026-08-25"
+    },
+    {
+      "id": "attapoll",
+      "slug": "attapoll",
+      "name": "AttaPoll",
       "submitted_at": "2026-08-25"
     },
     {
@@ -460,15 +460,15 @@
       "submitted_at": "2026-08-23"
     },
     {
-      "id": "buyhatke",
-      "slug": "buyhatke",
-      "name": "Buyhatke",
-      "submitted_at": "2026-08-23"
-    },
-    {
       "id": "honey",
       "slug": "honey",
       "name": "Honey by PayPal",
+      "submitted_at": "2026-08-23"
+    },
+    {
+      "id": "buyhatke",
+      "slug": "buyhatke",
+      "name": "Buyhatke",
       "submitted_at": "2026-08-23"
     }
   ]

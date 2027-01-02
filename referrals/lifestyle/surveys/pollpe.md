@@ -26,7 +26,7 @@ requirements:
   - Download PollPe and register with invite code STABLERSLEET
   - Complete your quick profile survey
   - Receive ₹10 free instant signup coins to start earning
-terms_url: https://pollpe.app/terms-conditions
+terms_url: https://pollpe.app
 submitted_by:
   username: saketkesar
   display_name: Saket Kesar
