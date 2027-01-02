@@ -79,6 +79,9 @@ alternative_codes:
   - code: DEESQ7
     submitted_by: whoqo88-gif
     note: Community contributor code (1 billion free tokens for both sides, 13 uses left; redeem in Settings within 48 hours of sign-up)
+  - code: 5G55Z3
+    submitted_by: 100sinida-droid
+    note: Community contributor code (1 billion free tokens for both sides)
 status: active
 category:
   - technology
