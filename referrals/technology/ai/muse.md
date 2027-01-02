@@ -73,6 +73,9 @@ alternative_codes:
   - code: CQMXMR
     submitted_by: gate50505
     note: Community contributor code (1 billion free tokens for both sides, 28 uses remaining)
+      - code: P813EM
+        submitted_by: Tenesh255
+            note: Community contributor code  (1 billion free tokens for both sides)
 status: active
 category:
   - technology
