@@ -73,9 +73,18 @@ alternative_codes:
   - code: CQMXMR
     submitted_by: gate50505
     note: Community contributor code (1 billion free tokens for both sides, 28 uses remaining)
-- code: P813EM
-submitted_by: Tenesh255
+  - code: RNTWSC
+    submitted_by: 100sinida-droid
+    note: My own referral code - disclosure, I may benefit when it is used
+  - code: DEESQ7
+    submitted_by: whoqo88-gif
+    note: Community contributor code (1 billion free tokens for both sides, 13 uses left; redeem in Settings within 48 hours of sign-up)
+  - code: 5G55Z3
+    submitted_by: 100sinida-droid
     note: Community contributor code (1 billion free tokens for both sides)
+  - code: ZF8KFX
+    submitted_by: bponghogan
+    note: Community contributor code (1 billion free tokens for both sides, 20 uses remaining)
 status: active
 category:
   - technology
