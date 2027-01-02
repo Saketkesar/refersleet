@@ -35,7 +35,13 @@ export const Navbar: React.FC = () => {
     <header className="sticky top-0 z-50 bg-page border-b border-line">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
         <div className="flex items-center gap-8">
-          <Link to="/" className="font-display text-2xl font-extrabold tracking-tight">refersleet</Link>
+          <Link to="/" className="flex items-center gap-2 shrink-0" aria-label="Refersleet home">
+            <img
+              src={`${import.meta.env.BASE_URL}logo.png`}
+              alt="Refersleet"
+              className="h-6 sm:h-7 w-auto object-contain"
+            />
+          </Link>
           <nav className="hidden md:flex gap-6" aria-label="Main">{LINKS.map(link)}</nav>
         </div>
         <div className="flex items-center gap-2">

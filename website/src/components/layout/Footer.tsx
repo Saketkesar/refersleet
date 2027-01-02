@@ -11,7 +11,14 @@ export const Footer: React.FC = () => (
         <a href="https://github.com/Saketkesar/refersleet" target="_blank" rel="noopener noreferrer" className="hover:text-ink">GitHub</a>
         <a href="mailto:kesarsaket607@gmail.com" className="hover:text-ink">Contact</a>
       </nav>
-      <p>Refersleet is an open-source referral directory maintained by Saket Kesar.</p>
+      <div className="flex items-center gap-2">
+        <img
+          src={`${import.meta.env.BASE_URL}favicon.png`}
+          alt="Refersleet icon"
+          className="w-5 h-5 rounded object-contain"
+        />
+        <p>Refersleet is an open-source referral directory maintained by Saket Kesar.</p>
+      </div>
     </div>
   </footer>
 );
