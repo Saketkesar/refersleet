@@ -76,6 +76,9 @@ alternative_codes:
   - code: RNTWSC
     submitted_by: 100sinida-droid
     note: My own referral code - disclosure, I may benefit when it is used
+  - code: DEESQ7
+    submitted_by: whoqo88-gif
+    note: Community contributor code (1 billion free tokens for both sides, 13 uses left; redeem in Settings within 48 hours of sign-up)
 status: active
 category:
   - technology
