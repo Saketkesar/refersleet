@@ -1,56 +1,132 @@
 [
   {
-    "id": "yap-cash",
-    "name": "Yap Cash",
-    "slug": "yap-cash",
-    "code": "YC-GETSAKET",
+    "id": "agent-router",
+    "name": "Agent Router",
+    "slug": "agent-router",
     "status": "active",
     "category": [
       "technology"
     ],
     "subcategories": [
-      "ai"
+      "ai",
+      "developer"
     ],
     "country": [
       "US",
       "IN",
-      "GB",
-      "CA",
-      "DE",
-      "AU"
+      "EU"
     ],
     "payout_methods": [
-      "gift_card"
+      "ai_credits"
     ],
-    "official_website": "https://yapcash.ai",
+    "official_website": "https://agentrouter.org",
     "reward": {
-      "referrer": "$5 gift card per 5 active users",
-      "referred_user": "+200 XP free bonus",
-      "type": "gift_card",
-      "description": "Earn free gift cards just by using ChatGPT & Claude. Join with invite link or code YC-GETSAKET to get +200 XP free instantly when installing the browser extension. Referrers receive a $5 gift card per 5 users who use the extension for 7 days."
+      "referrer": "$150.00 AI Credits",
+      "referred_user": "$50.00 AI Compute Credits",
+      "type": "dual_sided",
+      "description": "For each friend you invite to register, you get a $150.00 reward and your friend gets a $50.00 reward in AI compute credits (not real money). Transfer the reward amount to your account balance through the transfer function."
     },
     "eligibility": [
-      "New Yap Cash users",
-      "Desktop Chrome / Chromium browser for the extension",
-      "Use ChatGPT or Claude with the extension active"
+      "Developers, AI researchers, and autonomous agent builders",
+      "Standard OpenAI-compatible API client support"
     ],
     "requirements": [
-      "Visit https://yapcash.ai/invite?ref=YC-GETSAKET",
-      "Install the Yap Cash browser extension",
-      "Claim your +200 XP free sign-up bonus",
-      "Use ChatGPT or Claude with the extension active for 7 days"
+      "Sign up via invite link on Agent Router",
+      "Transfer the reward amount to your account balance using the transfer function",
+      "Use $50.00 AI credits across Claude 3.5 Sonnet, GPT-4o, DeepSeek, and open models"
     ],
-    "terms_url": "https://yapcash.ai",
+    "terms_url": "https://agentrouter.org/terms",
     "submitted_by": {
       "username": "saketkesar",
       "display_name": "Saket Kesar",
       "avatar": "https://avatars.githubusercontent.com/u/93246904?v=4"
     },
-    "submitted_at": "2026-09-30",
-    "last_verified": "2026-09-30",
+    "submitted_at": "2026-08-23",
+    "last_verified": "2026-08-23",
     "verification": {
       "status": "official-verified",
-      "working_votes": 1,
+      "working_votes": 0,
+      "not_working_votes": 0,
+      "reward_changed_votes": 0,
+      "confidence": 100
+    },
+    "tags": [
+      "ai",
+      "developer",
+      "llm-routing",
+      "api-credits",
+      "dual-sided"
+    ],
+    "screenshots": [
+      "https://agentrouter.org/logo.png"
+    ],
+    "description": "Agent Router is an intelligent routing infrastructure for LLMs and autonomous agents. For each friend you invite to register, you get a $150.00 reward and your friend gets a $50.00 reward in AI credits (not real money). Transfer the reward amount to your account balance through the transfer function. The more friends you invite, the more rewards you will get.\n",
+    "notes": "Credits can be directly transferred to your active API balance for model inference.\n",
+    "redirect": {
+      "redirect_slug": "agent-router",
+      "disclosure_required": true,
+      "featured": false,
+      "destination_url": "https://agentrouter.org"
+    },
+    "markdown_content": "# Agent Router Referral Program\n\nFor each friend you invite to register, you get a **$150.00 reward** and your friend gets a **$50.00 reward** in AI credits (not real money).\n\n### How It Works:\n1. **Invite Friends**: Share your unique referral link with developers and AI builders.\n2. **Friend Registers**: Your friend gets **$50.00 in AI credits** on signup.\n3. **Receive $150.00 Reward**: You receive **$150.00 in AI credits** per registration.\n4. **Transfer to Balance**: Transfer the reward amount to your account balance through the transfer function.\n5. The more friends you invite, the more rewards you get.",
+    "source_file": "referrals/technology/ai/agent-router.md",
+    "referral_url": "https://saketkesar.github.io/refersleet/r/agent-router"
+  },
+  {
+    "id": "chatwait",
+    "name": "Chatwait",
+    "slug": "chatwait",
+    "code": "pgnajd",
+    "status": "active",
+    "category": [
+      "technology"
+    ],
+    "subcategories": [
+      "ai",
+      "passive-income",
+      "rewards"
+    ],
+    "country": [
+      "US",
+      "CA",
+      "GB",
+      "IN",
+      "AU",
+      "DE",
+      "FR"
+    ],
+    "payout_methods": [
+      "cash",
+      "paypal"
+    ],
+    "official_website": "https://chatwait.com",
+    "reward": {
+      "referrer": "50% ad revenue share & referral cash bonuses",
+      "referred_user": "Get paid 50% ad revenue while AI thinks (ChatGPT, Claude & Gemini)",
+      "type": "dual_sided",
+      "description": "Earn real cash while waiting for ChatGPT, Claude, and Gemini to generate responses. Chatwait is an open-source browser extension that displays a single dismissible sponsored line and pays you 50% of the ad revenue in USD straight to your bank via Whop."
+    },
+    "eligibility": [
+      "Users with Google Chrome, Chromium browsers, or Mozilla Firefox",
+      "Active users of ChatGPT, Claude, or Google Gemini"
+    ],
+    "requirements": [
+      "Install the Chatwait extension for Chrome or Firefox via invite link https://chatwait.com/r/pgnajd",
+      "Sign in to your account",
+      "Browse AI chats as usual; earn 50% of advertiser bids on qualified impressions",
+      "Cash out real USD earnings via Whop directly to your bank account"
+    ],
+    "terms_url": "https://chatwait.com",
+    "submitted_by": {
+      "username": "saketkesar",
+      "display_name": "Saket Kesar",
+      "avatar": "https://avatars.githubusercontent.com/u/93246904?v=4"
+    },
+    "submitted_at": "2026-10-21",
+    "last_verified": "2026-10-21",
+    "verification": {
+      "status": "official-verified",
+      "working_votes": 6,
       "not_working_votes": 0,
       "reward_changed_votes": 0,
       "confidence": 100
@@ -59,25 +135,108 @@
       "ai",
       "chatgpt",
       "claude",
+      "gemini",
       "browser-extension",
-      "gift-cards",
+      "passive-income",
       "rewards",
-      "free-xp"
+      "cash"
     ],
     "screenshots": [
-      "https://lh3.googleusercontent.com/Ue3P4LEcLv5-s89USU-QmPM9bVPAlg5l-dxLQ1wDTWB3cLCH_NRokxlRl17by5osCfNA1LwnoXBbsqqRDV8RfgQjj6g=s120"
+      "https://chatwait.com/icon.svg"
     ],
-    "description": "Yap Cash lets you earn real gift cards simply by using ChatGPT and Claude for your daily tasks. Install the official browser extension with invite link or referral code YC-GETSAKET to immediately unlock a +200 XP welcome bonus. Every 5 referrals who keep the extension active for 7 days yield a $5 gift card.\n",
-    "notes": "Passive reward points accumulate as you prompt ChatGPT and Claude. Gift card rewards can be redeemed once the threshold is reached.\n",
+    "description": "Chatwait is an open-source browser extension that pays users 50% of ad revenue for showing a single, dismissible sponsored line while ChatGPT, Claude, and Gemini are generating responses. It never touches or reads chat text, requires no ad clicking, and pays in real USD via Whop.\n",
+    "notes": "Zero chat access: Open source on GitHub (chatwait/chatwait-extension). Real cash earnings instead of points. Payouts can be cashed out via Whop directly to your bank account 30 days after earnings.\n",
     "redirect": {
-      "redirect_slug": "yapcash",
+      "redirect_slug": "chatwait",
       "disclosure_required": true,
       "featured": true,
-      "destination_url": "https://yapcash.ai/invite?ref=YC-GETSAKET"
+      "destination_url": "https://chatwait.com/r/pgnajd"
     },
-    "markdown_content": "# Yap Cash Referral Program\n\nEarn free gift cards just by chatting with ChatGPT and Claude using the Yap Cash browser extension.\n\n### Referral Code:\n**`YC-GETSAKET`**\n\n### Referral Link:\n[https://yapcash.ai/invite?ref=YC-GETSAKET](https://yapcash.ai/invite?ref=YC-GETSAKET)\n\n### How to Claim:\n1. Visit the [Yap Cash invite page](https://yapcash.ai/invite?ref=YC-GETSAKET).\n2. Install the free Chrome browser extension.\n3. Sign in to claim your **+200 XP free bonus**.\n4. Use ChatGPT or Claude normally for 7 days to qualify for all reward tiers and redeem gift cards!",
-    "source_file": "referrals/technology/ai/yap-cash.md",
-    "referral_url": "https://saketkesar.github.io/refersleet/r/yapcash"
+    "markdown_content": "# Chatwait Referral Program\n\nEarn passive income while using ChatGPT, Claude, and Gemini with **Chatwait**:\n\n- **Invite Link**: [https://chatwait.com/r/pgnajd](https://chatwait.com/r/pgnajd)\n- **Referral Code**: `pgnajd`\n- **Supported Browsers**: Google Chrome, Brave, Edge, Opera, Mozilla Firefox\n- **Official Website**: [https://chatwait.com](https://chatwait.com)\n\n---\n\n### What is Chatwait?\nChatwait is an open-source browser extension that displays one sponsored, dismissible line in the dead layout space beneath your prompt while AI models are generating text. Advertisers bid in a live auction for this placement, and Chatwait shares **50% of the revenue directly with you**.\n\n### Key Features & Benefits:\n- **50% Revenue Share**: Half of every dollar bid by advertisers goes directly to your balance.\n- **Real USD Cash**: No convoluted reward tiers or points; withdraw real money via Whop directly to your bank account.\n- **Privacy First (Zero Chat Access)**: The extension renders in layout dead space and never touches, reads, or transmits prompt or AI message content. Fully open-source on GitHub.\n- **Cross-Platform AI Support**: Works seamlessly on ChatGPT (`chatgpt.com`), Claude (`claude.ai`), and Google Gemini (`gemini.google.com`).\n- **No Clicking Required**: You earn simply for qualified impressions while the AI model is thinking.\n\n---\n\n### How to Join & Start Earning:\n1. **Download & Install**: Visit [https://chatwait.com/r/pgnajd](https://chatwait.com/r/pgnajd) and add Chatwait to Chrome or Firefox.\n2. **Sign In**: Create or link your Chatwait account with referral code **`pgnajd`**.\n3. **Prompt as Normal**: As you use ChatGPT, Claude, or Gemini, watch your balance accumulate in the extension popup.\n4. **Cash Out**: Withdraw your USD earnings straight to your bank via Whop 30 days after earnings!",
+    "source_file": "referrals/technology/ai/chatwait.md",
+    "referral_url": "https://saketkesar.github.io/refersleet/r/chatwait"
+  },
+  {
+    "id": "kuro",
+    "name": "Kuro",
+    "slug": "kuro",
+    "code": "ren7v7",
+    "status": "active",
+    "category": [
+      "technology"
+    ],
+    "subcategories": [
+      "ai",
+      "passive-income",
+      "rewards"
+    ],
+    "country": [
+      "IN",
+      "US",
+      "GB",
+      "CA",
+      "AU"
+    ],
+    "payout_methods": [
+      "upi",
+      "cash"
+    ],
+    "official_website": "https://trykuro.app",
+    "reward": {
+      "referrer": "₹100 bonus per active referral (after 1 hour of recording)",
+      "referred_user": "₹100/hour for accepted recordings + ₹100 welcome bonus",
+      "type": "dual_sided",
+      "description": "Record your screen while you study or work. Kuro pays you ₹100/hour for accepted recordings to help train frontier AI models on real computer workflows. Referrers receive ₹100 once their invitee completes their first hour of real paid work. Payouts via Amazon Pay, Flipkart, and Uber gift cards starting at ₹300."
+    },
+    "eligibility": [
+      "Windows (10/11) or macOS desktop/laptop users",
+      "Genuine computer activity (study, research, work, design, note-taking)"
+    ],
+    "requirements": [
+      "Download and install Kuro for macOS or Windows via invite link https://trykuro.app/r/ren7v7",
+      "Sign in and turn on background recording during daily computer work",
+      "On-device local filters automatically detect and mask sensitive apps (banking, passwords, messaging)",
+      "Accumulate earnings at ₹100/hour and cash out via Amazon Pay, Flipkart, or Uber vouchers starting at ₹300"
+    ],
+    "terms_url": "https://trykuro.app/legal/terms",
+    "submitted_by": {
+      "username": "saketkesar",
+      "display_name": "Saket Kesar",
+      "avatar": "https://avatars.githubusercontent.com/u/93246904?v=4"
+    },
+    "submitted_at": "2026-10-24",
+    "last_verified": "2026-10-24",
+    "verification": {
+      "status": "official-verified",
+      "working_votes": 6,
+      "not_working_votes": 0,
+      "reward_changed_votes": 0,
+      "confidence": 100
+    },
+    "tags": [
+      "ai",
+      "passive-income",
+      "screen-recording",
+      "rewards",
+      "work-from-home",
+      "cash",
+      "gift-cards"
+    ],
+    "screenshots": [
+      "https://trykuro.app/icon.svg",
+      "https://trykuro.app/og.png"
+    ],
+    "description": "Kuro is a frontier AI research platform that pays you ₹100/hour for recording real computer work as you study, code, browse, or take notes. With automatic on-device privacy masking, sensitive password, messaging, and banking data is filtered locally before upload.\n",
+    "notes": "Kuro pays ₹100/hour for accepted recordings of knowledge work. Payouts are handled via Tremendous gift cards (Amazon Pay, Flipkart, Uber) with a ₹300 minimum threshold. Local privacy safeguards run completely on-device.\n",
+    "redirect": {
+      "redirect_slug": "kuro",
+      "disclosure_required": true,
+      "featured": true,
+      "destination_url": "https://trykuro.app/r/ren7v7"
+    },
+    "markdown_content": "# Kuro Referral Program\n\nEarn **₹100 per hour** just by using your computer for study or work with **Kuro**:\n\n- **Invite Link**: [https://trykuro.app/r/ren7v7](https://trykuro.app/r/ren7v7)\n- **Referral Code**: `ren7v7`\n- **Supported Platforms**: Windows 10/11, macOS (Apple Silicon & Intel)\n- **Official Website**: [https://trykuro.app](https://trykuro.app)\n\n---\n\n### What is Kuro?\nKuro is a platform built for frontier AI research. Kuro collects recordings of real computer workflows to train future AI models to understand how people click, switch applications, and solve problems on computers. Instead of collecting your data for free, Kuro pays you **₹100/hour** for recorded knowledge work.\n\n### Key Highlights & Features:\n- **₹100/Hour Pay Rate**: Earn money while studying, taking notes, browsing, coding, or working on assignments.\n- **₹100 Dual-Sided Referral Bonus**: Receive a ₹100 bonus with code `ren7v7`, and referrers earn ₹100 once you complete 1 hour of accepted work.\n- **On-Device Local Privacy Safeguards**: Local filters automatically detect password fields, password managers, messaging apps (WhatsApp, Telegram), and banking/checkout pages, instantly masking and pausing recording before data ever touches disk or network.\n- **Reliable Payouts**: Cash out starting at ₹300 via Amazon Pay, Flipkart, and Uber gift cards powered by Tremendous.\n- **You Are in Control**: Turn recording on or off anytime with a single click from the macOS menu bar or Windows system tray.\n\n---\n\n### How to Join & Start Earning:\n1. **Download the App**: Visit [https://trykuro.app/r/ren7v7](https://trykuro.app/r/ren7v7) and download Kuro for Mac or Windows.\n2. **Sign In**: Launch Kuro and sign in with your referral code **`ren7v7`**.\n3. **Turn On Recording**: Toggle recording on when you begin your study or work sessions.\n4. **Cash Out**: Request your payout directly in gift cards (Amazon Pay, Flipkart, Uber) once your balance reaches ₹300!",
+    "source_file": "referrals/technology/ai/kuro.md",
+    "referral_url": "https://saketkesar.github.io/refersleet/r/kuro"
   },
   {
     "id": "muse",
@@ -298,142 +457,57 @@
     "referral_url": "https://saketkesar.github.io/refersleet/r/muse"
   },
   {
-    "id": "kuro",
-    "name": "Kuro",
-    "slug": "kuro",
-    "code": "ren7v7",
+    "id": "yap-cash",
+    "name": "Yap Cash",
+    "slug": "yap-cash",
+    "code": "YC-GETSAKET",
     "status": "active",
     "category": [
       "technology"
     ],
     "subcategories": [
-      "ai",
-      "passive-income",
-      "rewards"
+      "ai"
     ],
     "country": [
-      "IN",
       "US",
+      "IN",
       "GB",
       "CA",
+      "DE",
       "AU"
     ],
     "payout_methods": [
-      "upi",
-      "cash"
+      "gift_card"
     ],
-    "official_website": "https://trykuro.app",
+    "official_website": "https://yapcash.ai",
     "reward": {
-      "referrer": "₹100 bonus per active referral (after 1 hour of recording)",
-      "referred_user": "₹100/hour for accepted recordings + ₹100 welcome bonus",
-      "type": "dual_sided",
-      "description": "Record your screen while you study or work. Kuro pays you ₹100/hour for accepted recordings to help train frontier AI models on real computer workflows. Referrers receive ₹100 once their invitee completes their first hour of real paid work. Payouts via Amazon Pay, Flipkart, and Uber gift cards starting at ₹300."
+      "referrer": "$5 gift card per 5 active users",
+      "referred_user": "+200 XP free bonus",
+      "type": "gift_card",
+      "description": "Earn free gift cards just by using ChatGPT & Claude. Join with invite link or code YC-GETSAKET to get +200 XP free instantly when installing the browser extension. Referrers receive a $5 gift card per 5 users who use the extension for 7 days."
     },
     "eligibility": [
-      "Windows (10/11) or macOS desktop/laptop users",
-      "Genuine computer activity (study, research, work, design, note-taking)"
+      "New Yap Cash users",
+      "Desktop Chrome / Chromium browser for the extension",
+      "Use ChatGPT or Claude with the extension active"
     ],
     "requirements": [
-      "Download and install Kuro for macOS or Windows via invite link https://trykuro.app/r/ren7v7",
-      "Sign in and turn on background recording during daily computer work",
-      "On-device local filters automatically detect and mask sensitive apps (banking, passwords, messaging)",
-      "Accumulate earnings at ₹100/hour and cash out via Amazon Pay, Flipkart, or Uber vouchers starting at ₹300"
+      "Visit https://yapcash.ai/invite?ref=YC-GETSAKET",
+      "Install the Yap Cash browser extension",
+      "Claim your +200 XP free sign-up bonus",
+      "Use ChatGPT or Claude with the extension active for 7 days"
     ],
-    "terms_url": "https://trykuro.app/legal/terms",
+    "terms_url": "https://yapcash.ai",
     "submitted_by": {
       "username": "saketkesar",
       "display_name": "Saket Kesar",
       "avatar": "https://avatars.githubusercontent.com/u/93246904?v=4"
     },
-    "submitted_at": "2026-10-24",
-    "last_verified": "2026-10-24",
+    "submitted_at": "2026-09-30",
+    "last_verified": "2026-09-30",
     "verification": {
       "status": "official-verified",
-      "working_votes": 6,
-      "not_working_votes": 0,
-      "reward_changed_votes": 0,
-      "confidence": 100
-    },
-    "tags": [
-      "ai",
-      "passive-income",
-      "screen-recording",
-      "rewards",
-      "work-from-home",
-      "cash",
-      "gift-cards"
-    ],
-    "screenshots": [
-      "https://trykuro.app/icon.svg",
-      "https://trykuro.app/og.png"
-    ],
-    "description": "Kuro is a frontier AI research platform that pays you ₹100/hour for recording real computer work as you study, code, browse, or take notes. With automatic on-device privacy masking, sensitive password, messaging, and banking data is filtered locally before upload.\n",
-    "notes": "Kuro pays ₹100/hour for accepted recordings of knowledge work. Payouts are handled via Tremendous gift cards (Amazon Pay, Flipkart, Uber) with a ₹300 minimum threshold. Local privacy safeguards run completely on-device.\n",
-    "redirect": {
-      "redirect_slug": "kuro",
-      "disclosure_required": true,
-      "featured": true,
-      "destination_url": "https://trykuro.app/r/ren7v7"
-    },
-    "markdown_content": "# Kuro Referral Program\n\nEarn **₹100 per hour** just by using your computer for study or work with **Kuro**:\n\n- **Invite Link**: [https://trykuro.app/r/ren7v7](https://trykuro.app/r/ren7v7)\n- **Referral Code**: `ren7v7`\n- **Supported Platforms**: Windows 10/11, macOS (Apple Silicon & Intel)\n- **Official Website**: [https://trykuro.app](https://trykuro.app)\n\n---\n\n### What is Kuro?\nKuro is a platform built for frontier AI research. Kuro collects recordings of real computer workflows to train future AI models to understand how people click, switch applications, and solve problems on computers. Instead of collecting your data for free, Kuro pays you **₹100/hour** for recorded knowledge work.\n\n### Key Highlights & Features:\n- **₹100/Hour Pay Rate**: Earn money while studying, taking notes, browsing, coding, or working on assignments.\n- **₹100 Dual-Sided Referral Bonus**: Receive a ₹100 bonus with code `ren7v7`, and referrers earn ₹100 once you complete 1 hour of accepted work.\n- **On-Device Local Privacy Safeguards**: Local filters automatically detect password fields, password managers, messaging apps (WhatsApp, Telegram), and banking/checkout pages, instantly masking and pausing recording before data ever touches disk or network.\n- **Reliable Payouts**: Cash out starting at ₹300 via Amazon Pay, Flipkart, and Uber gift cards powered by Tremendous.\n- **You Are in Control**: Turn recording on or off anytime with a single click from the macOS menu bar or Windows system tray.\n\n---\n\n### How to Join & Start Earning:\n1. **Download the App**: Visit [https://trykuro.app/r/ren7v7](https://trykuro.app/r/ren7v7) and download Kuro for Mac or Windows.\n2. **Sign In**: Launch Kuro and sign in with your referral code **`ren7v7`**.\n3. **Turn On Recording**: Toggle recording on when you begin your study or work sessions.\n4. **Cash Out**: Request your payout directly in gift cards (Amazon Pay, Flipkart, Uber) once your balance reaches ₹300!",
-    "source_file": "referrals/technology/ai/kuro.md",
-    "referral_url": "https://saketkesar.github.io/refersleet/r/kuro"
-  },
-  {
-    "id": "chatwait",
-    "name": "Chatwait",
-    "slug": "chatwait",
-    "code": "pgnajd",
-    "status": "active",
-    "category": [
-      "technology"
-    ],
-    "subcategories": [
-      "ai",
-      "passive-income",
-      "rewards"
-    ],
-    "country": [
-      "US",
-      "CA",
-      "GB",
-      "IN",
-      "AU",
-      "DE",
-      "FR"
-    ],
-    "payout_methods": [
-      "cash",
-      "paypal"
-    ],
-    "official_website": "https://chatwait.com",
-    "reward": {
-      "referrer": "50% ad revenue share & referral cash bonuses",
-      "referred_user": "Get paid 50% ad revenue while AI thinks (ChatGPT, Claude & Gemini)",
-      "type": "dual_sided",
-      "description": "Earn real cash while waiting for ChatGPT, Claude, and Gemini to generate responses. Chatwait is an open-source browser extension that displays a single dismissible sponsored line and pays you 50% of the ad revenue in USD straight to your bank via Whop."
-    },
-    "eligibility": [
-      "Users with Google Chrome, Chromium browsers, or Mozilla Firefox",
-      "Active users of ChatGPT, Claude, or Google Gemini"
-    ],
-    "requirements": [
-      "Install the Chatwait extension for Chrome or Firefox via invite link https://chatwait.com/r/pgnajd",
-      "Sign in to your account",
-      "Browse AI chats as usual; earn 50% of advertiser bids on qualified impressions",
-      "Cash out real USD earnings via Whop directly to your bank account"
-    ],
-    "terms_url": "https://chatwait.com",
-    "submitted_by": {
-      "username": "saketkesar",
-      "display_name": "Saket Kesar",
-      "avatar": "https://avatars.githubusercontent.com/u/93246904?v=4"
-    },
-    "submitted_at": "2026-10-21",
-    "last_verified": "2026-10-21",
-    "verification": {
-      "status": "official-verified",
-      "working_votes": 6,
+      "working_votes": 1,
       "not_working_votes": 0,
       "reward_changed_votes": 0,
       "confidence": 100
@@ -442,64 +516,63 @@
       "ai",
       "chatgpt",
       "claude",
-      "gemini",
       "browser-extension",
-      "passive-income",
+      "gift-cards",
       "rewards",
-      "cash"
+      "free-xp"
     ],
     "screenshots": [
-      "https://chatwait.com/icon.svg"
+      "https://lh3.googleusercontent.com/Ue3P4LEcLv5-s89USU-QmPM9bVPAlg5l-dxLQ1wDTWB3cLCH_NRokxlRl17by5osCfNA1LwnoXBbsqqRDV8RfgQjj6g=s120"
     ],
-    "description": "Chatwait is an open-source browser extension that pays users 50% of ad revenue for showing a single, dismissible sponsored line while ChatGPT, Claude, and Gemini are generating responses. It never touches or reads chat text, requires no ad clicking, and pays in real USD via Whop.\n",
-    "notes": "Zero chat access: Open source on GitHub (chatwait/chatwait-extension). Real cash earnings instead of points. Payouts can be cashed out via Whop directly to your bank account 30 days after earnings.\n",
+    "description": "Yap Cash lets you earn real gift cards simply by using ChatGPT and Claude for your daily tasks. Install the official browser extension with invite link or referral code YC-GETSAKET to immediately unlock a +200 XP welcome bonus. Every 5 referrals who keep the extension active for 7 days yield a $5 gift card.\n",
+    "notes": "Passive reward points accumulate as you prompt ChatGPT and Claude. Gift card rewards can be redeemed once the threshold is reached.\n",
     "redirect": {
-      "redirect_slug": "chatwait",
+      "redirect_slug": "yapcash",
       "disclosure_required": true,
       "featured": true,
-      "destination_url": "https://chatwait.com/r/pgnajd"
+      "destination_url": "https://yapcash.ai/invite?ref=YC-GETSAKET"
     },
-    "markdown_content": "# Chatwait Referral Program\n\nEarn passive income while using ChatGPT, Claude, and Gemini with **Chatwait**:\n\n- **Invite Link**: [https://chatwait.com/r/pgnajd](https://chatwait.com/r/pgnajd)\n- **Referral Code**: `pgnajd`\n- **Supported Browsers**: Google Chrome, Brave, Edge, Opera, Mozilla Firefox\n- **Official Website**: [https://chatwait.com](https://chatwait.com)\n\n---\n\n### What is Chatwait?\nChatwait is an open-source browser extension that displays one sponsored, dismissible line in the dead layout space beneath your prompt while AI models are generating text. Advertisers bid in a live auction for this placement, and Chatwait shares **50% of the revenue directly with you**.\n\n### Key Features & Benefits:\n- **50% Revenue Share**: Half of every dollar bid by advertisers goes directly to your balance.\n- **Real USD Cash**: No convoluted reward tiers or points; withdraw real money via Whop directly to your bank account.\n- **Privacy First (Zero Chat Access)**: The extension renders in layout dead space and never touches, reads, or transmits prompt or AI message content. Fully open-source on GitHub.\n- **Cross-Platform AI Support**: Works seamlessly on ChatGPT (`chatgpt.com`), Claude (`claude.ai`), and Google Gemini (`gemini.google.com`).\n- **No Clicking Required**: You earn simply for qualified impressions while the AI model is thinking.\n\n---\n\n### How to Join & Start Earning:\n1. **Download & Install**: Visit [https://chatwait.com/r/pgnajd](https://chatwait.com/r/pgnajd) and add Chatwait to Chrome or Firefox.\n2. **Sign In**: Create or link your Chatwait account with referral code **`pgnajd`**.\n3. **Prompt as Normal**: As you use ChatGPT, Claude, or Gemini, watch your balance accumulate in the extension popup.\n4. **Cash Out**: Withdraw your USD earnings straight to your bank via Whop 30 days after earnings!",
-    "source_file": "referrals/technology/ai/chatwait.md",
-    "referral_url": "https://saketkesar.github.io/refersleet/r/chatwait"
+    "markdown_content": "# Yap Cash Referral Program\n\nEarn free gift cards just by chatting with ChatGPT and Claude using the Yap Cash browser extension.\n\n### Referral Code:\n**`YC-GETSAKET`**\n\n### Referral Link:\n[https://yapcash.ai/invite?ref=YC-GETSAKET](https://yapcash.ai/invite?ref=YC-GETSAKET)\n\n### How to Claim:\n1. Visit the [Yap Cash invite page](https://yapcash.ai/invite?ref=YC-GETSAKET).\n2. Install the free Chrome browser extension.\n3. Sign in to claim your **+200 XP free bonus**.\n4. Use ChatGPT or Claude normally for 7 days to qualify for all reward tiers and redeem gift cards!",
+    "source_file": "referrals/technology/ai/yap-cash.md",
+    "referral_url": "https://saketkesar.github.io/refersleet/r/yapcash"
   },
   {
-    "id": "agent-router",
-    "name": "Agent Router",
-    "slug": "agent-router",
+    "id": "buyhatke",
+    "name": "Buyhatke",
+    "slug": "buyhatke",
     "status": "active",
     "category": [
-      "technology"
+      "shopping"
     ],
     "subcategories": [
-      "ai",
-      "developer"
+      "ecommerce",
+      "gift-cards"
     ],
     "country": [
-      "US",
       "IN",
-      "EU"
+      "US"
     ],
     "payout_methods": [
-      "ai_credits"
+      "discount",
+      "gift_card"
     ],
-    "official_website": "https://agentrouter.org",
+    "official_website": "https://buyhatke.com",
     "reward": {
-      "referrer": "$150.00 AI Credits",
-      "referred_user": "$50.00 AI Compute Credits",
-      "type": "dual_sided",
-      "description": "For each friend you invite to register, you get a $150.00 reward and your friend gets a $50.00 reward in AI compute credits (not real money). Transfer the reward amount to your account balance through the transfer function."
+      "referrer": "Instant points per order + Brand commissions",
+      "referred_user": "Discounts on hundreds of brand gift cards + Auto coupons",
+      "type": "sale_reward_cps",
+      "description": "Earn instant rewards points in your wallet and brand commissions for every gift card order your friends place from hundreds of top brands."
     },
     "eligibility": [
-      "Developers, AI researchers, and autonomous agent builders",
-      "Standard OpenAI-compatible API client support"
+      "All online shoppers and gift card buyers",
+      "Works across Amazon, Flipkart, Myntra, Swiggy, and hundreds of top brands"
     ],
     "requirements": [
-      "Sign up via invite link on Agent Router",
-      "Transfer the reward amount to your account balance using the transfer function",
-      "Use $50.00 AI credits across Claude 3.5 Sonnet, GPT-4o, DeepSeek, and open models"
+      "Share your unique referral link via WhatsApp, Email, or Social Media",
+      "Friends sign up using your link and purchase their first gift card",
+      "Receive reward points instantly in your rewards wallet for every order placed"
     ],
-    "terms_url": "https://agentrouter.org/terms",
+    "terms_url": "https://buyhatke.com/gift-cards/referral/brand-commissions",
     "submitted_by": {
       "username": "saketkesar",
       "display_name": "Saket Kesar",
@@ -508,33 +581,32 @@
     "submitted_at": "2026-08-23",
     "last_verified": "2026-08-23",
     "verification": {
-      "status": "official-verified",
+      "status": "community-verified",
       "working_votes": 0,
       "not_working_votes": 0,
       "reward_changed_votes": 0,
       "confidence": 100
     },
     "tags": [
-      "ai",
-      "developer",
-      "llm-routing",
-      "api-credits",
-      "dual-sided"
+      "shopping",
+      "gift-cards",
+      "brand-commissions",
+      "sale-reward-cps"
     ],
     "screenshots": [
-      "https://agentrouter.org/logo.png"
+      "https://lh3.googleusercontent.com/5MCP76SIC04mQLsYFJGteu_4jm8EDkW80WX9QtkK9b_cZwyIWhXGJqUBAZDSr7q6cEQhyamxc7taUJZpHsXg_J17=s120"
     ],
-    "description": "Agent Router is an intelligent routing infrastructure for LLMs and autonomous agents. For each friend you invite to register, you get a $150.00 reward and your friend gets a $50.00 reward in AI credits (not real money). Transfer the reward amount to your account balance through the transfer function. The more friends you invite, the more rewards you will get.\n",
-    "notes": "Credits can be directly transferred to your active API balance for model inference.\n",
+    "description": "Buyhatke Gift Card Referral Program lets you earn instant wallet points and brand commissions whenever your referred friends purchase gift cards across hundreds of top retail brands.\n",
+    "notes": "Check full brand commission rates at https://buyhatke.com/gift-cards/referral/brand-commissions\n",
     "redirect": {
-      "redirect_slug": "agent-router",
+      "redirect_slug": "buyhatke",
       "disclosure_required": true,
       "featured": false,
-      "destination_url": "https://agentrouter.org"
+      "destination_url": "https://buyhatke.com/gift-cards/referral"
     },
-    "markdown_content": "# Agent Router Referral Program\n\nFor each friend you invite to register, you get a **$150.00 reward** and your friend gets a **$50.00 reward** in AI credits (not real money).\n\n### How It Works:\n1. **Invite Friends**: Share your unique referral link with developers and AI builders.\n2. **Friend Registers**: Your friend gets **$50.00 in AI credits** on signup.\n3. **Receive $150.00 Reward**: You receive **$150.00 in AI credits** per registration.\n4. **Transfer to Balance**: Transfer the reward amount to your account balance through the transfer function.\n5. The more friends you invite, the more rewards you get.",
-    "source_file": "referrals/technology/ai/agent-router.md",
-    "referral_url": "https://saketkesar.github.io/refersleet/r/agent-router"
+    "markdown_content": "# Buyhatke Gift Card Referral Program\n\nThree simple steps to start earning rewards:\n\n### 🔗 Step 01: Share your link\nCopy your unique referral link and share it with your friends via WhatsApp, Email or Social Media.\n\n### 🛍️ Step 02: Friends sign up & buy\nYour friends sign up using your link and purchase their first gift card from hundreds of brands.\n\n### 💰 Step 03: You get rewards\nVoila! You receive points instantly in your rewards wallet for every order your friends place. Check active brand commission tiers at `buyhatke.com/gift-cards/referral/brand-commissions`.",
+    "source_file": "referrals/shopping/ecommerce/buyhatke.md",
+    "referral_url": "https://saketkesar.github.io/refersleet/r/buyhatke"
   },
   {
     "id": "honey",
@@ -612,49 +684,52 @@
     "referral_url": "https://saketkesar.github.io/refersleet/r/honey"
   },
   {
-    "id": "buyhatke",
-    "name": "Buyhatke",
-    "slug": "buyhatke",
+    "id": "pawns-app",
+    "name": "Pawns.app",
+    "slug": "pawns-app",
     "status": "active",
     "category": [
-      "shopping"
+      "other"
     ],
     "subcategories": [
-      "ecommerce",
-      "gift-cards"
+      "rewards",
+      "passive-income"
     ],
     "country": [
+      "US",
       "IN",
-      "US"
+      "EU",
+      "GB"
     ],
     "payout_methods": [
-      "discount",
-      "gift_card"
+      "paypal",
+      "gift_card",
+      "crypto"
     ],
-    "official_website": "https://buyhatke.com",
+    "official_website": "https://pawns.app",
     "reward": {
-      "referrer": "Instant points per order + Brand commissions",
-      "referred_user": "Discounts on hundreds of brand gift cards + Auto coupons",
-      "type": "sale_reward_cps",
-      "description": "Earn instant rewards points in your wallet and brand commissions for every gift card order your friends place from hundreds of top brands."
+      "referrer": "$3 bonus ($1 x 3 payouts) + 10% commission",
+      "referred_user": "$3 Starter Bonus ($1 after each of first 3 payouts)",
+      "type": "dual_sided",
+      "description": "Kick-start your money-making journey on Pawns.app with a $3 bonus — $1 after your 1st payout, $1 after your 2nd payout, and $1 after your 3rd payout."
     },
     "eligibility": [
-      "All online shoppers and gift card buyers",
-      "Works across Amazon, Flipkart, Myntra, Swiggy, and hundreds of top brands"
+      "Available globally across Android, iOS, Windows, Mac, and Linux",
+      "Earn via internet sharing and surveys"
     ],
     "requirements": [
-      "Share your unique referral link via WhatsApp, Email, or Social Media",
-      "Friends sign up using your link and purchase their first gift card",
-      "Receive reward points instantly in your rewards wallet for every order placed"
+      "Sign up via invite link https://discoverpawns.eu/11436209",
+      "Complete email verification and install the app",
+      "Request payouts via PayPal, Crypto (Bitcoin), or Gift Cards to claim each $1 bonus"
     ],
-    "terms_url": "https://buyhatke.com/gift-cards/referral/brand-commissions",
+    "terms_url": "https://pawns.app/terms-of-use/",
     "submitted_by": {
       "username": "saketkesar",
       "display_name": "Saket Kesar",
       "avatar": "https://avatars.githubusercontent.com/u/93246904?v=4"
     },
-    "submitted_at": "2026-08-23",
-    "last_verified": "2026-08-23",
+    "submitted_at": "2026-08-25",
+    "last_verified": "2026-08-25",
     "verification": {
       "status": "community-verified",
       "working_votes": 0,
@@ -663,25 +738,26 @@
       "confidence": 100
     },
     "tags": [
-      "shopping",
-      "gift-cards",
-      "brand-commissions",
-      "sale-reward-cps"
+      "passive-income",
+      "internet-sharing",
+      "surveys",
+      "rewards",
+      "dual-sided"
     ],
     "screenshots": [
-      "https://lh3.googleusercontent.com/5MCP76SIC04mQLsYFJGteu_4jm8EDkW80WX9QtkK9b_cZwyIWhXGJqUBAZDSr7q6cEQhyamxc7taUJZpHsXg_J17=s120"
+      "https://play-lh.googleusercontent.com/dGrruXGFAm3JsLHZSoKDW5GvqctvQlrbewBkhMlxf6ykq996_XFAOC5yfkuJMUuhow7ICUrMsZFzpuI_h4nxkA=w480-h960-rw"
     ],
-    "description": "Buyhatke Gift Card Referral Program lets you earn instant wallet points and brand commissions whenever your referred friends purchase gift cards across hundreds of top retail brands.\n",
-    "notes": "Check full brand commission rates at https://buyhatke.com/gift-cards/referral/brand-commissions\n",
+    "description": "Pawns.app allows you to earn passive income by safely sharing unused internet bandwidth and completing high-paying online surveys. Cash out via PayPal, Bitcoin, or top brand gift cards.\n",
+    "notes": "$3 bonus distributed as $1 after payout 1, $1 after payout 2, $1 after payout 3.\n",
     "redirect": {
-      "redirect_slug": "buyhatke",
+      "redirect_slug": "pawns-app",
       "disclosure_required": true,
       "featured": false,
-      "destination_url": "https://buyhatke.com/gift-cards/referral"
+      "destination_url": "https://discoverpawns.eu/11436209"
     },
-    "markdown_content": "# Buyhatke Gift Card Referral Program\n\nThree simple steps to start earning rewards:\n\n### 🔗 Step 01: Share your link\nCopy your unique referral link and share it with your friends via WhatsApp, Email or Social Media.\n\n### 🛍️ Step 02: Friends sign up & buy\nYour friends sign up using your link and purchase their first gift card from hundreds of brands.\n\n### 💰 Step 03: You get rewards\nVoila! You receive points instantly in your rewards wallet for every order your friends place. Check active brand commission tiers at `buyhatke.com/gift-cards/referral/brand-commissions`.",
-    "source_file": "referrals/shopping/ecommerce/buyhatke.md",
-    "referral_url": "https://saketkesar.github.io/refersleet/r/buyhatke"
+    "markdown_content": "# Pawns.app Referral Program\n\nJoin Pawns.app and kick-start your money-making journey with a **$3 starter bonus**:\n\n- **$1** after your first payout\n- **$1** after your second payout\n- **$1** after your third payout\n\n### How to Claim:\n1. **Join Pawns.app**: Register using the magic invite link `https://discoverpawns.eu/11436209`.\n2. **Start Earning**: Share your bandwidth or complete quick surveys on mobile or desktop.\n3. **Get $3 Cash Bonus**: Receive an extra $1 bonus automatically credited after each of your first 3 cashouts.",
+    "source_file": "referrals/other/rewards/pawns-app.md",
+    "referral_url": "https://saketkesar.github.io/refersleet/r/pawns-app"
   },
   {
     "id": "zulti",
@@ -764,80 +840,70 @@
     "referral_url": "https://saketkesar.github.io/refersleet/r/zulti"
   },
   {
-    "id": "pawns-app",
-    "name": "Pawns.app",
-    "slug": "pawns-app",
+    "id": "pepehost",
+    "name": "PepeHost",
+    "slug": "pepehost",
     "status": "active",
     "category": [
       "other"
     ],
     "subcategories": [
-      "rewards",
-      "passive-income"
+      "gaming"
     ],
     "country": [
-      "US",
-      "IN",
-      "EU",
-      "GB"
+      "PL",
+      "DE"
     ],
     "payout_methods": [
-      "paypal",
-      "gift_card",
-      "crypto"
+      "discount"
     ],
-    "official_website": "https://pawns.app",
+    "official_website": "https://pepehost.eu/en/",
     "reward": {
-      "referrer": "$3 bonus ($1 x 3 payouts) + 10% commission",
-      "referred_user": "$3 Starter Bonus ($1 after each of first 3 payouts)",
-      "type": "dual_sided",
-      "description": "Kick-start your money-making journey on Pawns.app with a $3 bonus — $1 after your 1st payout, $1 after your 2nd payout, and $1 after your 3rd payout."
+      "referrer": "None, this is a public promo code",
+      "referred_user": "+10% extra balance on every top-up",
+      "type": "discount",
+      "description": "Enter the public code PEPEHOST10 when topping up your PepeHost balance and get 10% extra balance on every top-up. No expiry and no usage limit."
     },
     "eligibility": [
-      "Available globally across Android, iOS, Windows, Mac, and Linux",
-      "Earn via internet sharing and surveys"
+      "Anyone with a PepeHost account",
+      "Works for new and existing customers"
     ],
     "requirements": [
-      "Sign up via invite link https://discoverpawns.eu/11436209",
-      "Complete email verification and install the app",
-      "Request payouts via PayPal, Crypto (Bitcoin), or Gift Cards to claim each $1 bonus"
+      "Create an account on PepeHost",
+      "Enter the code PEPEHOST10 when you top up your balance"
     ],
-    "terms_url": "https://pawns.app/terms-of-use/",
+    "terms_url": "https://pepehost.eu/docs/Terms-of-Service.pdf",
     "submitted_by": {
-      "username": "saketkesar",
-      "display_name": "Saket Kesar",
-      "avatar": "https://avatars.githubusercontent.com/u/93246904?v=4"
+      "username": "pepehostpl",
+      "display_name": "PepeHost",
+      "avatar": "https://avatars.githubusercontent.com/u/347539569?v=4"
     },
-    "submitted_at": "2026-08-25",
-    "last_verified": "2026-08-25",
+    "submitted_at": "2026-12-22",
+    "last_verified": "2026-12-22",
     "verification": {
-      "status": "community-verified",
+      "status": "unverified",
       "working_votes": 0,
       "not_working_votes": 0,
       "reward_changed_votes": 0,
-      "confidence": 100
+      "confidence": 0
     },
     "tags": [
-      "passive-income",
-      "internet-sharing",
-      "surveys",
-      "rewards",
-      "dual-sided"
+      "gaming",
+      "minecraft",
+      "server-hosting",
+      "promo-code"
     ],
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/dGrruXGFAm3JsLHZSoKDW5GvqctvQlrbewBkhMlxf6ykq996_XFAOC5yfkuJMUuhow7ICUrMsZFzpuI_h4nxkA=w480-h960-rw"
-    ],
-    "description": "Pawns.app allows you to earn passive income by safely sharing unused internet bandwidth and completing high-paying online surveys. Cash out via PayPal, Bitcoin, or top brand gift cards.\n",
-    "notes": "$3 bonus distributed as $1 after payout 1, $1 after payout 2, $1 after payout 3.\n",
+    "description": "PepeHost is a Minecraft server hosting (Java and Bedrock) with servers in Germany and Poland and a Pterodactyl panel. New users can try a 7-day free test server.\n",
+    "notes": "Public promo code, not a personal referral link. Submitted by the owner of PepeHost.\n",
     "redirect": {
-      "redirect_slug": "pawns-app",
+      "redirect_slug": "pepehost",
       "disclosure_required": true,
       "featured": false,
-      "destination_url": "https://discoverpawns.eu/11436209"
+      "destination_url": "https://pepehost.eu/en/"
     },
-    "markdown_content": "# Pawns.app Referral Program\n\nJoin Pawns.app and kick-start your money-making journey with a **$3 starter bonus**:\n\n- **$1** after your first payout\n- **$1** after your second payout\n- **$1** after your third payout\n\n### How to Claim:\n1. **Join Pawns.app**: Register using the magic invite link `https://discoverpawns.eu/11436209`.\n2. **Start Earning**: Share your bandwidth or complete quick surveys on mobile or desktop.\n3. **Get $3 Cash Bonus**: Receive an extra $1 bonus automatically credited after each of your first 3 cashouts.",
-    "source_file": "referrals/other/rewards/pawns-app.md",
-    "referral_url": "https://saketkesar.github.io/refersleet/r/pawns-app"
+    "markdown_content": "# PepeHost Promo Code\n\nGet **10% extra balance on every top-up** at PepeHost:\n\n- **Code**: `PEPEHOST10`\n- **Reward**: +10% balance on every top-up, no expiry\n\n### How to Claim:\n1. **Sign Up**: Create an account at `https://pepehost.eu/en/`.\n2. **Top Up**: Add balance and enter the code `PEPEHOST10`.\n3. **Get Bonus**: 10% extra is added to your balance.",
+    "source_file": "referrals/other/gaming/pepehost.md",
+    "referral_url": "https://saketkesar.github.io/refersleet/r/pepehost"
   },
   {
     "id": "rooter",
@@ -910,144 +976,6 @@
     "markdown_content": "# Rooter Referral Program\n\nGet **₹100 worth of bonus coins and gaming rewards** when you install Rooter:\n\n- **Invite Link**: `https://rooter.app.link/0JMA1JuSS5b`\n- **Rewards**: Free Fire Diamonds, BGMI UC, Google Play gift cards, and Paytm cash\n\n### How to Claim:\n1. **Download App**: Open `https://rooter.app.link/0JMA1JuSS5b` to download Rooter.\n2. **Register**: Sign up using your mobile number.\n3. **Redeem Rewards**: Receive bonus coins in your Rooter wallet and redeem for gaming credits.",
     "source_file": "referrals/other/gaming/rooter.md",
     "referral_url": "https://saketkesar.github.io/refersleet/r/rooter"
-  },
-  {
-    "id": "pepehost",
-    "name": "PepeHost",
-    "slug": "pepehost",
-    "status": "active",
-    "category": [
-      "other"
-    ],
-    "subcategories": [
-      "gaming"
-    ],
-    "country": [
-      "PL",
-      "DE"
-    ],
-    "payout_methods": [
-      "discount"
-    ],
-    "official_website": "https://pepehost.eu/en/",
-    "reward": {
-      "referrer": "None, this is a public promo code",
-      "referred_user": "+10% extra balance on every top-up",
-      "type": "discount",
-      "description": "Enter the public code PEPEHOST10 when topping up your PepeHost balance and get 10% extra balance on every top-up. No expiry and no usage limit."
-    },
-    "eligibility": [
-      "Anyone with a PepeHost account",
-      "Works for new and existing customers"
-    ],
-    "requirements": [
-      "Create an account on PepeHost",
-      "Enter the code PEPEHOST10 when you top up your balance"
-    ],
-    "terms_url": "https://pepehost.eu/docs/Terms-of-Service.pdf",
-    "submitted_by": {
-      "username": "pepehostpl",
-      "display_name": "PepeHost",
-      "avatar": "https://avatars.githubusercontent.com/u/347539569?v=4"
-    },
-    "submitted_at": "2026-12-22",
-    "last_verified": "2026-12-22",
-    "verification": {
-      "status": "unverified",
-      "working_votes": 0,
-      "not_working_votes": 0,
-      "reward_changed_votes": 0,
-      "confidence": 0
-    },
-    "tags": [
-      "gaming",
-      "minecraft",
-      "server-hosting",
-      "promo-code"
-    ],
-    "description": "PepeHost is a Minecraft server hosting (Java and Bedrock) with servers in Germany and Poland and a Pterodactyl panel. New users can try a 7-day free test server.\n",
-    "notes": "Public promo code, not a personal referral link. Submitted by the owner of PepeHost.\n",
-    "redirect": {
-      "redirect_slug": "pepehost",
-      "disclosure_required": true,
-      "featured": false,
-      "destination_url": "https://pepehost.eu/en/"
-    },
-    "markdown_content": "# PepeHost Promo Code\n\nGet **10% extra balance on every top-up** at PepeHost:\n\n- **Code**: `PEPEHOST10`\n- **Reward**: +10% balance on every top-up, no expiry\n\n### How to Claim:\n1. **Sign Up**: Create an account at `https://pepehost.eu/en/`.\n2. **Top Up**: Add balance and enter the code `PEPEHOST10`.\n3. **Get Bonus**: 10% extra is added to your balance.",
-    "source_file": "referrals/other/gaming/pepehost.md",
-    "referral_url": "https://saketkesar.github.io/refersleet/r/pepehost"
-  },
-  {
-    "id": "pollpe",
-    "name": "PollPe",
-    "slug": "pollpe",
-    "status": "active",
-    "category": [
-      "lifestyle"
-    ],
-    "subcategories": [
-      "surveys",
-      "rewards"
-    ],
-    "country": [
-      "IN"
-    ],
-    "payout_methods": [
-      "upi",
-      "gift_card"
-    ],
-    "official_website": "https://pollpe.app",
-    "reward": {
-      "referrer": "100 PollPe Coins (₹10) + Referral bonuses",
-      "referred_user": "₹10 Free Instant Signup Bonus (Code: STABLERSLEET)",
-      "type": "dual_sided",
-      "description": "Answer quick polls and opinion surveys to earn real cash payouts via UPI, Amazon, and Flipkart gift cards. Sign up with code STABLERSLEET for ₹10 free instantly."
-    },
-    "eligibility": [
-      "Indian mobile users (Android & iOS)",
-      "Direct instant withdrawals to UPI and digital gift cards"
-    ],
-    "requirements": [
-      "Download PollPe and register with invite code STABLERSLEET",
-      "Complete your quick profile survey",
-      "Receive ₹10 free instant signup coins to start earning"
-    ],
-    "terms_url": "https://pollpe.app",
-    "submitted_by": {
-      "username": "saketkesar",
-      "display_name": "Saket Kesar",
-      "avatar": "https://avatars.githubusercontent.com/u/93246904?v=4"
-    },
-    "submitted_at": "2026-08-25",
-    "last_verified": "2026-08-25",
-    "verification": {
-      "status": "community-verified",
-      "working_votes": 0,
-      "not_working_votes": 0,
-      "reward_changed_votes": 0,
-      "confidence": 100
-    },
-    "tags": [
-      "surveys",
-      "rewards",
-      "upi-cash",
-      "gift-cards",
-      "opinion-rewards"
-    ],
-    "screenshots": [
-      "https://pollpe.app/_nuxt/pollpe-logo.Dc52NfG8.svg"
-    ],
-    "description": "PollPe turns your opinions into real money. Answer short polls, test brand experiences, and play games to earn coins that redeem for instant UPI cash, Amazon gift cards, and Flipkart vouchers.\n",
-    "notes": "Use referral code STABLERSLEET during signup for ₹10 instant bonus.\n",
-    "redirect": {
-      "redirect_slug": "pollpe",
-      "disclosure_required": true,
-      "featured": false,
-      "destination_url": "https://pollpe.app/r/STABLERSLEET"
-    },
-    "markdown_content": "# PollPe Referral Program\n\nYour opinion is worth money — start earning right now with **₹10 free instantly**:\n\n- **Sign up code**: `STABLERSLEET`\n- **Instant ₹10** free coins credited on registration\n- **Payout options**: Direct UPI, Amazon, Flipkart, and Google Play vouchers\n\n### How to Claim:\n1. **Install PollPe**: Open `https://pollpe.app/r/STABLERSLEET` and install the app.\n2. **Apply Code**: Enter referral code `STABLERSLEET` during signup.\n3. **Claim Bonus**: Complete your welcome poll to unlock ₹10 instantly.",
-    "source_file": "referrals/lifestyle/surveys/pollpe.md",
-    "referral_url": "https://saketkesar.github.io/refersleet/r/pollpe"
   },
   {
     "id": "attapoll",
@@ -1123,6 +1051,78 @@
     "markdown_content": "# AttaPoll Referral Program\n\nGet paid to take surveys on your smartphone with instant payout options:\n\n- **Invite link**: `https://attapoll.app/join/fzckw`\n- **Referral code**: `fzckw`\n- **Payout options**: PayPal, Revolut, Amazon, and Charity donations\n\n### How to Claim:\n1. **Install App**: Download AttaPoll via `https://attapoll.app/join/fzckw`.\n2. **Enter Code**: Use code `fzckw` during registration.\n3. **Take Surveys**: Complete surveys matched to your profile and cash out.",
     "source_file": "referrals/lifestyle/surveys/attapoll.md",
     "referral_url": "https://saketkesar.github.io/refersleet/r/attapoll"
+  },
+  {
+    "id": "pollpe",
+    "name": "PollPe",
+    "slug": "pollpe",
+    "status": "active",
+    "category": [
+      "lifestyle"
+    ],
+    "subcategories": [
+      "surveys",
+      "rewards"
+    ],
+    "country": [
+      "IN"
+    ],
+    "payout_methods": [
+      "upi",
+      "gift_card"
+    ],
+    "official_website": "https://pollpe.app",
+    "reward": {
+      "referrer": "100 PollPe Coins (₹10) + Referral bonuses",
+      "referred_user": "₹10 Free Instant Signup Bonus (Code: STABLERSLEET)",
+      "type": "dual_sided",
+      "description": "Answer quick polls and opinion surveys to earn real cash payouts via UPI, Amazon, and Flipkart gift cards. Sign up with code STABLERSLEET for ₹10 free instantly."
+    },
+    "eligibility": [
+      "Indian mobile users (Android & iOS)",
+      "Direct instant withdrawals to UPI and digital gift cards"
+    ],
+    "requirements": [
+      "Download PollPe and register with invite code STABLERSLEET",
+      "Complete your quick profile survey",
+      "Receive ₹10 free instant signup coins to start earning"
+    ],
+    "terms_url": "https://pollpe.app",
+    "submitted_by": {
+      "username": "saketkesar",
+      "display_name": "Saket Kesar",
+      "avatar": "https://avatars.githubusercontent.com/u/93246904?v=4"
+    },
+    "submitted_at": "2026-08-25",
+    "last_verified": "2026-08-25",
+    "verification": {
+      "status": "community-verified",
+      "working_votes": 0,
+      "not_working_votes": 0,
+      "reward_changed_votes": 0,
+      "confidence": 100
+    },
+    "tags": [
+      "surveys",
+      "rewards",
+      "upi-cash",
+      "gift-cards",
+      "opinion-rewards"
+    ],
+    "screenshots": [
+      "https://pollpe.app/_nuxt/pollpe-logo.Dc52NfG8.svg"
+    ],
+    "description": "PollPe turns your opinions into real money. Answer short polls, test brand experiences, and play games to earn coins that redeem for instant UPI cash, Amazon gift cards, and Flipkart vouchers.\n",
+    "notes": "Use referral code STABLERSLEET during signup for ₹10 instant bonus.\n",
+    "redirect": {
+      "redirect_slug": "pollpe",
+      "disclosure_required": true,
+      "featured": false,
+      "destination_url": "https://pollpe.app/r/STABLERSLEET"
+    },
+    "markdown_content": "# PollPe Referral Program\n\nYour opinion is worth money — start earning right now with **₹10 free instantly**:\n\n- **Sign up code**: `STABLERSLEET`\n- **Instant ₹10** free coins credited on registration\n- **Payout options**: Direct UPI, Amazon, Flipkart, and Google Play vouchers\n\n### How to Claim:\n1. **Install PollPe**: Open `https://pollpe.app/r/STABLERSLEET` and install the app.\n2. **Apply Code**: Enter referral code `STABLERSLEET` during signup.\n3. **Claim Bonus**: Complete your welcome poll to unlock ₹10 instantly.",
+    "source_file": "referrals/lifestyle/surveys/pollpe.md",
+    "referral_url": "https://saketkesar.github.io/refersleet/r/pollpe"
   },
   {
     "id": "bitpont",
