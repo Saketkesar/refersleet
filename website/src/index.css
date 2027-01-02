@@ -17,9 +17,9 @@
   --color-ink: #171410;
   --color-soft: #4d483f;
   --color-muted: #6d675c;
-  --color-brand: #c2410c;
-  --color-brand-strong: #9a3412;
-  --color-brand-tint: #fff1e8;
+  --color-brand: #ea580c;
+  --color-brand-strong: #c2410c;
+  --color-brand-tint: #fff7ed;
   --color-ok: #17663f;
   --color-ok-tint: #e7f4ec;
   --color-bad: #b42318;
@@ -33,9 +33,9 @@
   --color-ink: #f5f1ea;
   --color-soft: #d3ccc0;
   --color-muted: #a69e90;
-  --color-brand: #fb8a4c;
-  --color-brand-strong: #ffab7d;
-  --color-brand-tint: #37200f;
+  --color-brand: #f97316;
+  --color-brand-strong: #ea580c;
+  --color-brand-tint: #3a1f0b;
   --color-ok: #74d3a0;
   --color-ok-tint: #12301f;
   --color-bad: #ff9a90;
@@ -52,10 +52,10 @@
 
 @layer components {
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: .375rem; min-height: 2.5rem; padding: .5rem 1rem; border-radius: 6px; font-weight: 600; font-size: .875rem; cursor: pointer; border: 1px solid transparent; }
-  .btn-primary { background: var(--color-ink); color: var(--color-page); }
-  .btn-primary:hover { background: var(--color-brand); }
+  .btn-primary { background: var(--color-brand); color: #ffffff; }
+  .btn-primary:hover { background: var(--color-brand-strong); }
   .btn-secondary { border-color: var(--color-line); color: var(--color-ink); background: var(--color-page); }
-  .btn-secondary:hover { border-color: var(--color-ink); }
+  .btn-secondary:hover { border-color: var(--color-brand); color: var(--color-brand); }
   .tag { display: inline-block; font-size: .75rem; font-weight: 600; padding: .125rem .5rem; border-radius: 4px; background: var(--color-panel); color: var(--color-soft); }
   .field { background: var(--color-page); border: 1px solid var(--color-line); border-radius: 6px; color: var(--color-ink); }
 
